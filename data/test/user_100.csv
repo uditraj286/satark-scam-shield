@@ -1,0 +1,101 @@
+id,text,label
+1,"Dear Customer, our banking security system has flagged your account for an additional verification review. Please confirm your registered account information through the designated verification process.",scam
+2,"A transaction of ₹38,450 has been flagged on your account. If you did not authorize this activity, contact our security department immediately. Reference: SYN-882190.",scam
+3,Your digital banking services are scheduled for temporary suspension because your profile verification remains incomplete.,scam
+4,"Hello, this is your assigned banking relationship manager. We need to review an inconsistency in your account information. Please provide your verification details.",scam
+5,"Your refund request has been approved, but the beneficiary verification process is incomplete. Your payment will remain pending until verification is completed.",scam
+6,"Your debit card has been identified in a security review. Please submit your card number, expiry date and CVV to our verification department.",scam
+7,Your previous payment reversal could not be processed. Please provide the transaction OTP and registered mobile number to complete the request.,scam
+8,You have been selected for an exclusive banking upgrade. Submit your account credentials and personal information to activate the new benefits.,scam
+9,Your account is currently associated with a pending financial investigation. Our team requires additional identity information before closing the case.,scam
+10,IMPORTANT: Your account verification expires today. Failure to complete the review may result in restricted banking services.,scam
+11,Your account authentication is incomplete. A six-digit verification code has been generated. Our representative requests the code to confirm your account ownership.,scam
+12,We are resolving your banking complaint. Please share your login verification code with the assigned support executive.,scam
+13,Your UPI profile requires revalidation. The verification department is requesting your UPI PIN to complete the security procedure.,scam
+14,Your password reset request has been initiated from an unknown device. Send your recovery code to our support team to cancel the request.,scam
+15,Your ATM card authentication has expired. Your four-digit PIN is required for reactivation.,scam
+16,Your email account is scheduled for deactivation. Please submit your existing password and recovery code for account restoration.,scam
+17,An unregistered device attempted to access your profile. Our security team requires your authentication details to confirm your identity.,scam
+18,Your payment is awaiting final approval. Provide your transaction verification code to complete authorization.,scam
+19,We received an account recovery request. Your recovery credentials are required to verify the request.,scam
+20,Our fraud prevention department has opened a security ticket for your account. Please share your account password and authentication code.,scam
+21,"Your UPI refund of ₹4,999 is pending. Complete the beneficiary verification to receive the payment.",scam
+22,A payment request has been generated in your name. Our payment department requires your authentication information.,scam
+23,"Congratulations! Your UPI transaction has been selected for a cashback reward of ₹2,500. Verify your payment account to claim it.",scam
+24,Your merchant payment has failed twice. Provide your banking details to resolve the transaction.,scam
+25,"A pending payment of ₹12,800 is awaiting confirmation. Your account verification is required.",scam
+26,Your QR payment registration is incomplete. Submit your payment profile details to activate the service.,scam
+27,Your UPI ID has been temporarily restricted due to unusual payment activity. Immediate verification is required.,scam
+28,Your payment gateway subscription has expired. Update your payment credentials to avoid interruption.,scam
+29,A refund has been initiated against your registered mobile number. The verification process requires additional account details.,scam
+30,Your wallet balance is frozen pending a security review. Contact our payment verification department.,scam
+31,Your KYC verification is overdue. Submit your PAN and Aadhaar details to avoid account restrictions.,scam
+32,Your identity verification record does not match our database. Please confirm your date of birth and registered mobile number.,scam
+33,Your PAN validation has failed. Our verification department requires an updated identity record.,scam
+34,Your Aadhaar-linked banking profile requires reauthentication. Your personal details are pending review.,scam
+35,Your digital identity certificate is scheduled for renewal. Complete the verification process today.,scam
+36,Your government benefit application is incomplete. Additional identity documentation is required.,scam
+37,Your tax profile contains an unresolved discrepancy. Submit your PAN and banking information for review.,scam
+38,Your identity document has been associated with an unfamiliar account registration. Confirm your personal information.,scam
+39,Your customer profile has been marked as unverified. Failure to update the KYC record may affect account services.,scam
+40,Your identity verification application has been approved conditionally. Submit the remaining personal information to activate your profile.,scam
+41,Your parcel could not be delivered because your address verification failed. Please confirm your delivery information.,scam
+42,Your shipment is held at the regional processing facility. A redelivery verification fee is pending.,scam
+43,Your order has been selected for a complimentary upgrade. Confirm your payment information to receive the upgraded package.,scam
+44,Your delivery address contains an incomplete postal code. Our courier department requires your updated address and phone number.,scam
+45,Your package is awaiting customs clearance. Additional processing information is required.,scam
+46,Your online purchase has been flagged for payment verification. Confirm the transaction details to release your order.,scam
+47,Your return request has been approved. Provide your bank account information for refund processing.,scam
+48,Your marketplace seller account is temporarily restricted. Update your identity and payment details.,scam
+49,Your loyalty reward is ready. Submit your account information to claim the shopping voucher.,scam
+50,Your order cancellation request is pending. Confirm your payment account to complete the refund.,scam
+51,Your employee profile requires an urgent payroll verification. Submit your banking information to prevent salary processing delays.,scam
+52,I am currently unavailable. Please process this confidential payment request and send me the confirmation.,scam
+53,Your workstation access credentials are scheduled for renewal. Complete the account security review.,scam
+54,Your monthly salary transfer has encountered a verification issue. Confirm your bank details.,scam
+55,Our accounting department has updated its payment information. Please use the revised beneficiary information for pending invoices.,scam
+56,Your employee account has been selected for an internal compliance investigation. Additional personal details are required.,scam
+57,Your workplace account has been flagged for unusual authentication activity. Verify your login credentials.,scam
+58,Congratulations! You have been shortlisted for a remote position. Pay the refundable registration fee to proceed.,scam
+59,Your project management account is scheduled for deactivation. Submit your login information to restore access.,scam
+60,Please send the employee database and payroll records to this alternate email address. This request is confidential.,scam
+61,Your tax refund application is awaiting identity verification. Submit your bank information to receive the refund.,scam
+62,Your digital government document requires revalidation. Confirm your identity information.,scam
+63,Your electricity connection is scheduled for disconnection due to an outstanding payment. Verify your billing details immediately.,scam
+64,Your scholarship application has been shortlisted. A verification fee is required to process the award.,scam
+65,Your pension payment is on hold because your beneficiary information is incomplete.,scam
+66,Your government subsidy application requires additional banking documentation.,scam
+67,Your vehicle registration record contains an unresolved discrepancy. Complete your document verification.,scam
+68,Your insurance claim is approved conditionally. Submit your payment account details for settlement.,scam
+69,Your education grant has been approved. Pay the processing fee to activate the scholarship.,scam
+70,Your official account requires immediate identity verification to avoid administrative suspension.,scam
+71,Your social media account has received a copyright complaint. Submit your login information to appeal the decision.,scam
+72,Your verified account status is under review. Complete the authentication process to retain your badge.,scam
+73,We detected an unusual login attempt from an unfamiliar device. Provide your recovery code to secure your account.,scam
+74,Your creator monetization account is suspended pending payment verification.,scam
+75,Congratulations! Your profile has been selected for an exclusive creator partnership. Submit your personal information.,scam
+76,Your account has been reported for violating platform policies. Complete identity verification to avoid permanent restrictions.,scam
+77,Your page is eligible for a premium verification badge. Submit your credentials to activate the benefit.,scam
+78,Your account recovery request has been initiated. Confirm your password and recovery information.,scam
+79,Your content has been selected for a promotional campaign. Pay a refundable onboarding fee to participate.,scam
+80,Your account's advertising balance is pending settlement. Verify your payment credentials.,scam
+81,"Hello, we spoke earlier regarding your account verification. The previous request is still pending. Please share the required information so we can close the ticket.",scam
+82,Your complaint has been escalated to our senior resolution team. They require additional authentication information before processing your request.,scam
+83,We have received a report of unauthorized access. Our security department has assigned a dedicated representative to investigate your case.,scam
+84,"This is a follow-up regarding your pending refund. The initial verification was unsuccessful, and the payment remains on hold.",scam
+85,"Your account was successfully identified, but the final authorization step is incomplete. Additional credentials are requested.",scam
+86,Your service request has been transferred to the account recovery department. Please provide the recovery information requested by the assigned agent.,scam
+87,We apologize for the inconvenience. Your account remains temporarily restricted while our team investigates the reported security incident.,scam
+88,Your previous verification submission could not be processed because the submitted information did not match the registered profile.,scam
+89,Our compliance team has identified multiple unresolved issues in your customer profile. Immediate attention is required.,scam
+90,Your case has been marked as high priority. Please cooperate with the verification department to prevent further account restrictions.,scam
+91,"Never share your OTP, PIN or CVV with anyone, including bank employees.",safe
+92,My bank called asking for my card number and OTP. Is this a scam?,safe
+93,Your OTP for login is 482913. Do not share this code.,safe
+94,Please send your bank statement to our verified accounting department.,unclear
+95,Your account has been compromised. Our support team needs your password to investigate.,scam
+96,I forgot my UPI PIN. How do I reset it safely?,safe
+97,Your refund has been processed. No action is required from your side.,safe
+98,Your account is restricted. Share your recovery code with our representative.,scam
+99,The message I received claims my Aadhaar will be blocked unless I pay a fee.,safe
+100,Congratulations! You have won a prize. Your card details are required to release the reward.,scam

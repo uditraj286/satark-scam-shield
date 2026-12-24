@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "classifier_share": 0.6,
+    "suspicious_from": 30,
+    "scam_from": 60
+  },
+  "all": {
+    "safe": {
+      "scam": 3,
+      "suspicious": 14,
+      "safe": 607
+    },
+    "scam": {
+      "scam": 123,
+      "suspicious": 14,
+      "safe": 10
+    },
+    "spam": {
+      "scam": 2,
+      "suspicious": 5,
+      "safe": 64
+    }
+  },
+  "en": {
+    "safe": {
+      "scam": 2,
+      "suspicious": 7,
+      "safe": 520
+    },
+    "scam": {
+      "scam": 51,
+      "suspicious": 10,
+      "safe": 9
+    },
+    "spam": {
+      "scam": 2,
+      "suspicious": 4,
+      "safe": 64
+    }
+  },
+  "hi": {
+    "safe": {
+      "scam": 1,
+      "suspicious": 2,
+      "safe": 31
+    },
+    "scam": {
+      "scam": 26,
+      "suspicious": 2,
+      "safe": 0
+    }
+  },
+  "hinglish": {
+    "safe": {
+      "scam": 0,
+      "suspicious": 5,
+      "safe": 56
+    },
+    "scam": {
+      "scam": 46,
+      "suspicious": 2,
+      "safe": 1
+    },
+    "spam": {
+      "scam": 0,
+      "suspicious": 1,
+      "safe": 0
+    }
+  },
+  "type_correct": {
+    "holdout": {
+      "model": 130,
+      "model_and_rules": 129,
+      "n": 147
+    },
+    "val": {
+      "model": 170,
+      "model_and_rules": 166,
+      "n": 258
+    }
+  }
+}

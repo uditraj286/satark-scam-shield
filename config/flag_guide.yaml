@@ -1,0 +1,67 @@
+# Extra help for each red flag, shown in the page.
+#   real:  can a genuine message have this too?
+#   check: what the reader can do
+# The meaning itself is the "why" text in rules.yaml.
+secret_ask:
+  real: {en: "No. A real bank never asks for your OTP, PIN or password.", hi: "नहीं। असली बैंक आपसे OTP, PIN या पासवर्ड कभी नहीं माँगता।"}
+  check: {en: "Do not reply. Call the number printed on your card.", hi: "जवाब न दें। कार्ड पर छपे नंबर पर कॉल करें।"}
+personal_info:
+  real: {en: "Real offices may need these, but on their own site, app or counter, not in a reply.", hi: "असली दफ़्तर को भी इनकी ज़रूरत हो सकती है, पर अपनी वेबसाइट, ऐप या काउंटर पर, मैसेज के जवाब में नहीं।"}
+  check: {en: "Do not reply with them. Ask at the branch or on the official site.", hi: "जवाब में न भेजें। शाखा में या आधिकारिक वेबसाइट पर पूछें।"}
+pin_to_receive:
+  real: {en: "No. Money reaches you without any PIN.", hi: "नहीं। पैसे आने के लिए कोई PIN नहीं लगता।"}
+  check: {en: "Decline the request in your payment app.", hi: "पेमेंट ऐप में रिक्वेस्ट को मना कर दें।"}
+fake_police:
+  real: {en: "Real police do not arrest or question anyone on a video call.", hi: "असली पुलिस वीडियो कॉल पर गिरफ़्तारी या पूछताछ नहीं करती।"}
+  check: {en: "Cut the call. Tell your family and call 1930.", hi: "कॉल काटें। परिवार को बताएँ और 1930 पर कॉल करें।"}
+isolation:
+  real: {en: "Almost never. Honest people do not mind if you ask your family.", hi: "लगभग कभी नहीं। सच्चे लोगों को आपके परिवार से पूछने पर दिक्कत नहीं होती।"}
+  check: {en: "Cut the call and talk to someone you trust.", hi: "कॉल काटें और किसी भरोसेमंद से बात करें।"}
+block_threat:
+  real: {en: "Sometimes. Banks do send notices, so check before you worry.", hi: "कभी-कभी। बैंक भी सूचना भेजते हैं, इसलिए घबराने से पहले जाँचें।"}
+  check: {en: "Open the official app yourself and see if there is any notice.", hi: "आधिकारिक ऐप खुद खोलें और देखें कि कोई सूचना है या नहीं।"}
+power_cut:
+  real: {en: "Bill reminders are real. A sudden cut tonight with a number to call is a common scam.", hi: "बिल की याद असली हो सकती है। आज रात बिजली कटने की धमकी और साथ में कॉल नंबर, आम ठगी है।"}
+  check: {en: "Look at your bill in the electricity company's app or office.", hi: "बिजली कंपनी के ऐप या दफ़्तर में अपना बिल देखें।"}
+urgency:
+  real: {en: "Yes. Real payment reminders also say this, so alone it does not prove a scam.", hi: "हाँ। असली पेमेंट की याद में भी ऐसा लिखा होता है, इसलिए सिर्फ़ इससे ठगी साबित नहीं होती।"}
+  check: {en: "Take five minutes. Check in the official app before you do anything.", hi: "पाँच मिनट रुकें। कुछ भी करने से पहले आधिकारिक ऐप में जाँचें।"}
+kyc_update:
+  real: {en: "Sometimes. Banks do remind you, but be careful if there is a link or a number to call.", hi: "कभी-कभी। बैंक भी याद दिलाते हैं, पर साथ में लिंक या कॉल नंबर हो तो सावधान रहें।"}
+  check: {en: "Do KYC only at the branch or in the bank's own app.", hi: "KYC सिर्फ़ शाखा में या बैंक के अपने ऐप में करें।"}
+verify_story:
+  real: {en: "Sometimes. Real companies say exactly what is pending and let you do it in their own app.", hi: "कभी-कभी। असली कंपनी साफ़ बताती है कि क्या बाकी है और अपने ऐप में करने देती है।"}
+  check: {en: "Do not reply. Open the company's own app and see if anything is pending there.", hi: "जवाब न दें। कंपनी का अपना ऐप खोलकर देखें कि वहाँ कुछ बाकी है या नहीं।"}
+fee_first:
+  real: {en: "Some couriers charge real customs duty. Jobs, prizes and loans should not ask for a fee first.", hi: "कुछ कूरियर असली कस्टम शुल्क लेते हैं। नौकरी, इनाम या लोन के लिए पहले फीस नहीं माँगी जानी चाहिए।"}
+  check: {en: "Check on the company's own website before you pay.", hi: "पैसे देने से पहले कंपनी की अपनी वेबसाइट पर जाँचें।"}
+send_money:
+  real: {en: "Yes. Family, shops and banks also ask for payments.", hi: "हाँ। परिवार, दुकानें और बैंक भी पैसे माँगते हैं।"}
+  check: {en: "Make sure you know who is asking. Call them on a number you already have.", hi: "पक्का करें कि कौन माँग रहा है। पहले से पता नंबर पर कॉल करें।"}
+relative_trouble:
+  real: {en: "It can be true, but scammers often copy this story.", hi: "यह सच हो सकता है, पर ठग अक्सर यही कहानी बनाते हैं।"}
+  check: {en: "Call the person on their old number, or ask another family member.", hi: "उनके पुराने नंबर पर कॉल करें या परिवार में किसी और से पूछें।"}
+prize:
+  real: {en: "Rarely. You cannot win a draw you never entered.", hi: "बहुत कम। जिस ड्रॉ में भाग नहीं लिया, उसमें इनाम नहीं मिलता।"}
+  check: {en: "Do not pay or reply.", hi: "पैसे न दें और जवाब न दें।"}
+easy_income:
+  real: {en: "Rarely. Real jobs tell you the company, the work and the interview.", hi: "बहुत कम। असली नौकरी में कंपनी, काम और इंटरव्यू की जानकारी होती है।"}
+  check: {en: "Look for the job on the company's own website.", hi: "नौकरी को कंपनी की अपनी वेबसाइट पर देखें।"}
+sure_profit:
+  real: {en: "No. Every real investment has some risk.", hi: "नहीं। हर असली निवेश में कुछ जोखिम होता है।"}
+  check: {en: "Do not send money. Ask an adult you trust.", hi: "पैसे न भेजें। किसी भरोसेमंद बड़े से पूछें।"}
+easy_loan:
+  real: {en: "Sometimes. Banks also advertise quick loans.", hi: "कभी-कभी। बैंक भी जल्दी लोन के विज्ञापन भेजते हैं।"}
+  check: {en: "Ask at a bank branch. Never pay to get a loan.", hi: "बैंक शाखा में पूछें। लोन पाने के लिए पहले पैसे न दें।"}
+remote_app:
+  real: {en: "Very rarely. A bank will not ask to see your screen.", hi: "बहुत कम। बैंक आपकी स्क्रीन देखने को नहीं कहता।"}
+  check: {en: "Do not install it. Already did? Turn off the internet and remove the app.", hi: "इसे इंस्टॉल न करें। कर लिया है? इंटरनेट बंद करें और ऐप हटा दें।"}
+refund_claim:
+  real: {en: "Sometimes. Real refunds usually come back by themselves.", hi: "कभी-कभी। असली रिफंड आम तौर पर अपने आप आ जाता है।"}
+  check: {en: "Check the order in the app where you paid.", hi: "जिस ऐप में पैसे दिए थे, उसी में ऑर्डर देखें।"}
+bad_link:
+  real: {en: "Some real companies use short links, but you cannot see where they go.", hi: "कुछ असली कंपनियाँ भी छोटे लिंक भेजती हैं, पर पता नहीं चलता कि वे कहाँ खुलेंगे।"}
+  check: {en: "Do not click. Type the company's website yourself.", hi: "क्लिक न करें। कंपनी की वेबसाइट खुद टाइप करें।"}
+plain_link:
+  real: {en: "Yes. Many real messages have links.", hi: "हाँ। बहुत से असली मैसेज में लिंक होते हैं।"}
+  check: {en: "Open the official app yourself instead of using the link.", hi: "लिंक की जगह आधिकारिक ऐप खुद खोलें।"}

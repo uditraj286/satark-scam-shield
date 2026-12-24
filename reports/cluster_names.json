@@ -1,0 +1,90 @@
+{
+  "train": {
+    "checked": 830,
+    "same_type": 650,
+    "by_type": {
+      "bill": "71/87",
+      "delivery": "80/87",
+      "digital_arrest": "42/43",
+      "job": "67/85",
+      "kyc": "167/223",
+      "loan": "64/72",
+      "lottery": "73/110",
+      "other": "46/54",
+      "otp": "40/69"
+    }
+  },
+  "unseen": {
+    "checked": 349,
+    "same_type": 253,
+    "by_type": {
+      "bill": "21/25",
+      "delivery": "21/26",
+      "digital_arrest": "8/11",
+      "job": "30/43",
+      "kyc": "78/106",
+      "loan": "12/20",
+      "lottery": "47/66",
+      "other": "25/32",
+      "otp": "11/20"
+    }
+  },
+  "final_types": {
+    "kyc": 425,
+    "other": 390,
+    "lottery": 341,
+    "job": 177,
+    "otp": 148,
+    "delivery": 147,
+    "digital_arrest": 143,
+    "bill": 119,
+    "loan": 98
+  },
+  "type_by_language": {
+    "bill": {
+      "hinglish": 51,
+      "en": 42,
+      "hi": 26
+    },
+    "delivery": {
+      "en": 72,
+      "hinglish": 38,
+      "hi": 37
+    },
+    "digital_arrest": {
+      "hinglish": 83,
+      "en": 33,
+      "hi": 27
+    },
+    "job": {
+      "en": 84,
+      "hinglish": 69,
+      "hi": 24
+    },
+    "kyc": {
+      "en": 315,
+      "hinglish": 62,
+      "hi": 48
+    },
+    "loan": {
+      "hinglish": 43,
+      "en": 32,
+      "hi": 23
+    },
+    "lottery": {
+      "en": 233,
+      "hinglish": 70,
+      "hi": 38
+    },
+    "other": {
+      "en": 246,
+      "hinglish": 84,
+      "hi": 60
+    },
+    "otp": {
+      "en": 65,
+      "hinglish": 43,
+      "hi": 40
+    }
+  }
+}

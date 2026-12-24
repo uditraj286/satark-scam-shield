@@ -1,0 +1,201 @@
+id,text,label,kind
+1,A supposed insurer asks for a card CVV and OTP to release a claim payment.,scam,payment_data_theft
+2,A fake document-verification desk asks for a copy of an identity card and an [OTP] in the same conversation. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,identity_theft
+3,"A legitimate payment receipt shows a masked UPI ID and a transaction reference, without requesting any action. The message includes a fictional reference [CASE-0102].",safe,payment_receipt
+4,A fake marketplace support account asks the buyer for an [OTP] to cancel an order. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,otp_theft
+5,A routine notice says an application is under review and lists a masked application reference only. The message includes a fictional reference [CASE-0112].,safe,routine_notification
+6,A supposed executive requests an urgent confidential transfer and tells the employee not to verify by phone. The message includes a fictional reference [CASE-0122].,scam,business_email_compromise
+7,"A legitimate security reminder says: 'Never share your OTP, PIN, CVV or password with anyone.'",safe,security_advice
+8,A notice claims a transaction reversal is blocked until the recipient submits [card number] and [CVV].,scam,payment_data_theft
+9,A message promises guaranteed investment returns and asks the recipient to transfer money to a personal account.,scam,investment_scam
+10,A fake vendor says its bank details have changed and pressures accounts staff to pay a new beneficiary without verification.,scam,invoice_redirection
+11,A message impersonating a tax office claims a refund is ready and asks for card details and an OTP. The message includes a fictional reference [CASE-0137].,scam,government_impersonation
+12,A notice claims an ATM card will be reactivated after the recipient shares their [ATM PIN]. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,pin_theft
+13,A message claims a social account will be deleted unless the user sends a password and recovery code to an agent. The message includes a fictional reference [CASE-0129].,scam,account_takeover
+14,A sender claims a manager approved an exception and asks the recipient to bypass the normal payment-verification process.,scam,process_bypass
+15,A message says: 'I will call the official number listed on the bank's website before taking any action.' The message includes a fictional reference [CASE-0159].,safe,security_advice
+16,A customer asks their bank whether a transaction reference [REF-0000] is genuine; no credentials are requested. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,customer_question
+17,A genuine HR notice asks employees to update emergency contacts through the company's known internal portal.,safe,routine_work_notice
+18,A purported copyright team asks the user to sign in through an unverified form and provide a one-time code. The message includes a fictional reference [CASE-0131].,scam,credential_harvesting
+19,A customer asks whether a KYC message they received is genuine and says they have not clicked anything.,safe,customer_question
+20,A supposed fraud investigator asks the recipient to share an [account password] to examine suspicious activity.,scam,credential_harvesting
+21,A user forwards a suspicious message to an IT team and asks them to investigate it. The message includes a fictional reference [CASE-0160].,safe,security_report
+22,A login notification says a new sign-in occurred and advises the user to review sessions in the official app.,safe,routine_notification
+23,A fake IT notice asks staff to send their password and MFA code to prevent account suspension.,scam,credential_harvesting
+24,An employee asks finance to verify a vendor bank-detail change using the established approval process. The message includes a fictional reference [CASE-0127].,safe,security_check
+25,A notice threatens account suspension unless the recipient sends their full identity number and banking credentials. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,identity_theft
+26,A notice claims a transaction reversal is blocked until the recipient submits [card number] and [CVV]. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,payment_data_theft
+27,A routine payslip notification says the document is available in the employee portal; it requests no credentials by message.,safe,routine_notification
+28,A customer asks whether a KYC message they received is genuine and says they have not clicked anything. The message includes a fictional reference [CASE-0111].,safe,customer_question
+29,A bank statement notification says the monthly statement is ready and can be viewed after signing in through the bank's usual app.,safe,routine_notification
+30,A message says a return refund is blocked until the customer sends their bank password. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+31,A genuine order update gives a parcel status and says no payment or personal information is needed.,safe,routine_notification
+32,A fake IT notice asks staff to send their password and MFA code to prevent account suspension. The message includes a fictional reference [CASE-0123].,scam,credential_harvesting
+33,"A message says a one-time code was generated, then asks the recipient to forward it to an unknown contact.",scam,otp_theft
+34,A fake seller claims a buyer must pay a refundable verification charge outside the marketplace.,scam,advance_fee_scam
+35,"A sender says they are from the fraud team, creates urgency, and asks the recipient to keep the conversation secret. The message includes a fictional reference [CASE-0154].",scam,social_engineering
+36,A legitimate policy reminder says a premium is due and directs the customer to the insurer's official app.,safe,routine_notification
+37,A legitimate public-service reminder advises users to access their application through the official government portal.,safe,security_advice
+38,A supposed courier agent asks for identity documents and a payment PIN to release a package. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,identity_and_pin_theft
+39,A delivery message claims a parcel is held and asks for card details to pay an unexpected redelivery fee.,scam,payment_data_theft
+40,"A message says a one-time code was generated, then asks the recipient to forward it to an unknown contact. It arrives as an unsolicited SMS and contains no verified sender identity.",scam,otp_theft
+41,A fake security desk asks for the recipient's [UPI PIN] to validate a refund. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,pin_theft
+42,A fake scholarship coordinator asks for a registration fee and banking password to release funds.,scam,advance_fee_scam
+43,A notice claims an ATM card will be reactivated after the recipient shares their [ATM PIN].,scam,pin_theft
+44,A message promises guaranteed investment returns and asks the recipient to transfer money to a personal account. The message includes a fictional reference [CASE-0145].,scam,investment_scam
+45,A banking alert claims an unfamiliar transfer is pending and asks the recipient to provide an [OTP] to dispute it. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+46,A fake friend claims to have lost access and asks for a login code sent to the recipient's phone.,scam,account_takeover
+47,A genuine HR notice asks employees to update emergency contacts through the company's known internal portal. The message includes a fictional reference [CASE-0126].,safe,routine_work_notice
+48,A notice threatens account suspension unless the recipient sends their full identity number and banking credentials. The message includes a fictional reference [CASE-0107].,scam,identity_theft
+49,"A sender says they are from the fraud team, creates urgency, and asks the recipient to keep the conversation secret.",scam,social_engineering
+50,A fake marketplace support account asks the buyer for an [OTP] to cancel an order. The message includes a fictional reference [CASE-0114].,scam,otp_theft
+51,A purported compliance officer requests a photo of an identity document and a selfie through an unknown messaging account. The message includes a fictional reference [CASE-0106].,scam,identity_theft
+52,A login notification says a new sign-in occurred and advises the user to review sessions in the official app. The message includes a fictional reference [CASE-0096].,safe,routine_notification
+53,A genuine-looking reminder says never enter a UPI PIN to receive money; use it only when authorizing a payment. The message includes a fictional reference [CASE-0104].,safe,security_advice
+54,A fake loan officer says approval is guaranteed after an upfront release fee and identity-document submission. The message includes a fictional reference [CASE-0146].,scam,advance_fee_scam
+55,A message claims payroll is delayed and requests a full card number and CVV for reprocessing.,scam,payment_data_theft
+56,A banking alert claims an unfamiliar transfer is pending and asks the recipient to provide an [OTP] to dispute it.,scam,credential_harvesting
+57,A message says an account review is incomplete and requests the recipient's [bank login] to restore access. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+58,A delivery message claims a parcel is held and asks for card details to pay an unexpected redelivery fee. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,payment_data_theft
+59,A message claims a UPI refund is waiting and asks for the recipient's [UPI PIN] to receive the money.,scam,pin_theft
+60,A banking alert claims an unfamiliar transfer is pending and asks the recipient to provide an [OTP] to dispute it. The message includes a fictional reference [CASE-0081].,scam,credential_harvesting
+61,A user asks whether scanning an unfamiliar QR code is safe before making a payment. The message includes a fictional reference [CASE-0103].,safe,customer_question
+62,A customer asks the marketplace whether a seller's request to pay outside the platform is safe.,safe,customer_question
+63,A sender claims a manager approved an exception and asks the recipient to bypass the normal payment-verification process. The message includes a fictional reference [CASE-0157].,scam,process_bypass
+64,A message claims a UPI refund is waiting and asks for the recipient's [UPI PIN] to receive the money. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,pin_theft
+65,A security reminder says platform staff will never ask for a password or one-time login code. The message includes a fictional reference [CASE-0136].,safe,security_advice
+66,A message says: 'I will call the official number listed on the bank's website before taking any action.',safe,security_advice
+67,A supposed courier agent asks for identity documents and a payment PIN to release a package. The message includes a fictional reference [CASE-0116].,scam,identity_and_pin_theft
+68,A fake merchant support message asks for a screenshot containing the recipient's full payment details and OTP.,scam,sensitive_data_collection
+69,A user asks how to reset a forgotten UPI PIN safely using their bank's official app.,safe,customer_question
+70,A supposed wallet team says a balance is frozen until the recipient provides [OTP] and [wallet password]. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+71,A supposed insurer asks for a card CVV and OTP to release a claim payment. The message includes a fictional reference [CASE-0147].,scam,payment_data_theft
+72,A fake merchant support message asks for a screenshot containing the recipient's full payment details and OTP. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,sensitive_data_collection
+73,A fake loan officer says approval is guaranteed after an upfront release fee and identity-document submission.,scam,advance_fee_scam
+74,A message warns that digital banking will be restricted unless the recipient provides [OTP] and [registered phone number]. The message includes a fictional reference [CASE-0085].,scam,credential_harvesting
+75,A bank statement notification says the monthly statement is ready and can be viewed after signing in through the bank's usual app. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,routine_notification
+76,An employee asks finance to verify a vendor bank-detail change using the established approval process.,safe,security_check
+77,"A message claims KYC will expire today and asks for [Aadhaar number], [PAN] and [date of birth] through an unverified channel. The message includes a fictional reference [CASE-0105].",scam,identity_theft
+78,A user forwards a suspicious message to an IT team and asks them to investigate it.,safe,security_report
+79,A user asks whether a message requesting their recovery code is a scam.,safe,customer_question
+80,A fake seller claims a buyer must pay a refundable verification charge outside the marketplace. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,advance_fee_scam
+81,A bank statement notification says the monthly statement is ready and can be viewed after signing in through the bank's usual app. The message includes a fictional reference [CASE-0086].,safe,routine_notification
+82,A customer asks the marketplace whether a seller's request to pay outside the platform is safe. The message includes a fictional reference [CASE-0119].,safe,customer_question
+83,A legitimate reminder advises customers to complete KYC only through their bank's official app or branch. The message includes a fictional reference [CASE-0110].,safe,security_advice
+84,A genuine platform notification says a login occurred and recommends checking active sessions in account settings. The message includes a fictional reference [CASE-0134].,safe,routine_notification
+85,A student asks whether a scholarship message requesting an upfront fee is trustworthy. The message includes a fictional reference [CASE-0143].,safe,customer_question
+86,A fake marketplace support account asks the buyer for an [OTP] to cancel an order.,scam,otp_theft
+87,A payment request is disguised as an incoming payment and asks the recipient to approve it with their UPI PIN.,scam,payment_authorization_abuse
+88,A fake scholarship coordinator asks for a registration fee and banking password to release funds. The message includes a fictional reference [CASE-0141].,scam,advance_fee_scam
+89,A message claims payroll is delayed and requests a full card number and CVV for reprocessing. The message includes a fictional reference [CASE-0124].,scam,payment_data_theft
+90,A login notification says a new sign-in occurred and advises the user to review sessions in the official app. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,routine_notification
+91,A routine application update provides a masked reference number and says the application is still being reviewed.,safe,routine_notification
+92,A supposed fraud investigator asks the recipient to share an [account password] to examine suspicious activity. The message includes a fictional reference [CASE-0084].,scam,credential_harvesting
+93,A fake investment group asks the recipient to install an unknown app and deposit funds to unlock withdrawals. The message includes a fictional reference [CASE-0149].,scam,investment_scam
+94,A notice claims a QR reward can only be redeemed after entering a banking PIN. The message includes a fictional reference [CASE-0101].,scam,pin_theft
+95,A fake agent says a previous verification failed and asks for the same sensitive details again through a private chat. The message includes a fictional reference [CASE-0156].,scam,credential_harvesting
+96,A follow-up message claims the recipient already agreed to verification and asks them to send the still-missing OTP.,scam,conversation_manipulation
+97,A fake document-verification desk asks for a copy of an identity card and an [OTP] in the same conversation.,scam,identity_theft
+98,"A message claims KYC will expire today and asks for [Aadhaar number], [PAN] and [date of birth] through an unverified channel. It arrives as an unsolicited SMS and contains no verified sender identity.",scam,identity_theft
+99,A delivery message claims a parcel is held and asks for card details to pay an unexpected redelivery fee. The message includes a fictional reference [CASE-0113].,scam,payment_data_theft
+100,A message says monetization earnings are frozen until the creator pays an activation fee to a personal account.,scam,advance_fee_scam
+101,A user asks how to reset a forgotten UPI PIN safely using their bank's official app. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,customer_question
+102,A message warns that digital banking will be restricted unless the recipient provides [OTP] and [registered phone number].,scam,credential_harvesting
+103,A legitimate reminder advises customers to complete KYC only through their bank's official app or branch.,safe,security_advice
+104,A genuine-looking reminder says never enter a UPI PIN to receive money; use it only when authorizing a payment. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,security_advice
+105,A fake merchant support message asks for a screenshot containing the recipient's full payment details and OTP. The message includes a fictional reference [CASE-0100].,scam,sensitive_data_collection
+106,A payment request is disguised as an incoming payment and asks the recipient to approve it with their UPI PIN. The message includes a fictional reference [CASE-0099].,scam,payment_authorization_abuse
+107,A message says monetization earnings are frozen until the creator pays an activation fee to a personal account. The message includes a fictional reference [CASE-0132].,scam,advance_fee_scam
+108,A fake vendor says its bank details have changed and pressures accounts staff to pay a new beneficiary without verification. The message includes a fictional reference [CASE-0125].,scam,invoice_redirection
+109,A customer asks the marketplace whether a seller's request to pay outside the platform is safe. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,customer_question
+110,A user asks whether a message requesting their recovery code is a scam. The message includes a fictional reference [CASE-0135].,safe,customer_question
+111,A payment request is disguised as an incoming payment and asks the recipient to approve it with their UPI PIN. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,payment_authorization_abuse
+112,A message pretending to be HR asks an employee to send bank login credentials to correct a salary deposit. The message includes a fictional reference [CASE-0121].,scam,payroll_credential_theft
+113,A message says a return refund is blocked until the customer sends their bank password.,scam,credential_harvesting
+114,A message claims a social account will be deleted unless the user sends a password and recovery code to an agent.,scam,account_takeover
+115,A message says an account cannot be recovered until the recipient sends their [password] and [recovery code] to an agent. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+116,A message claims a pension record is blocked and requests identity documents through an unknown contact. The message includes a fictional reference [CASE-0139].,scam,identity_theft
+117,A legitimate policy reminder says a premium is due and directs the customer to the insurer's official app. The message includes a fictional reference [CASE-0150].,safe,routine_notification
+118,A fake friend claims to have lost access and asks for a login code sent to the recipient's phone. The message includes a fictional reference [CASE-0133].,scam,account_takeover
+119,A routine payslip notification says the document is available in the employee portal; it requests no credentials by message. The message includes a fictional reference [CASE-0128].,safe,routine_notification
+120,"A legitimate payment receipt shows a masked UPI ID and a transaction reference, without requesting any action.",safe,payment_receipt
+121,A message says an account review is incomplete and requests the recipient's [bank login] to restore access. The message includes a fictional reference [CASE-0082].,scam,credential_harvesting
+122,A user says: 'Someone asked me for my OTP. I did not share it. What should I do?',safe,customer_question
+123,A message says an account cannot be recovered until the recipient sends their [password] and [recovery code] to an agent.,scam,credential_harvesting
+124,A notice claims a transaction reversal is blocked until the recipient submits [card number] and [CVV]. The message includes a fictional reference [CASE-0083].,scam,payment_data_theft
+125,A message warns that digital banking will be restricted unless the recipient provides [OTP] and [registered phone number]. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting
+126,A delivery notification asks the recipient to check the tracking status inside the retailer's official app. The message includes a fictional reference [CASE-0120].,safe,routine_notification
+127,A message says an account cannot be recovered until the recipient sends their [password] and [recovery code] to an agent. The message includes a fictional reference [CASE-0090].,scam,credential_harvesting
+128,A fake investment group asks the recipient to install an unknown app and deposit funds to unlock withdrawals.,scam,investment_scam
+129,A genuine platform notification says a login occurred and recommends checking active sessions in account settings.,safe,routine_notification
+130,A notice claims an ATM card will be reactivated after the recipient shares their [ATM PIN]. The message includes a fictional reference [CASE-0091].,scam,pin_theft
+131,A user asks how to reset a forgotten UPI PIN safely using their bank's official app. The message includes a fictional reference [CASE-0095].,safe,customer_question
+132,A supposed executive requests an urgent confidential transfer and tells the employee not to verify by phone.,scam,business_email_compromise
+133,"A legitimate security reminder says: 'Never share your OTP, PIN, CVV or password with anyone.' The message includes a fictional reference [CASE-0094].",safe,security_advice
+134,A fake seller claims a buyer must pay a refundable verification charge outside the marketplace. The message includes a fictional reference [CASE-0117].,scam,advance_fee_scam
+135,A delivery notification asks the recipient to check the tracking status inside the retailer's official app. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,routine_notification
+136,A user says: 'Someone asked me for my OTP. I did not share it. What should I do?' The message includes a fictional reference [CASE-0158].,safe,customer_question
+137,A purported compliance officer requests a photo of an identity document and a selfie through an unknown messaging account.,scam,identity_theft
+138,A notice claims a QR reward can only be redeemed after entering a banking PIN. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,pin_theft
+139,A message claims an insurance policy will lapse unless the recipient shares their account password with an agent. The message includes a fictional reference [CASE-0148].,scam,credential_harvesting
+140,"A message apologizes for a delay, then asks the recipient to share a password so a support ticket can be closed.",scam,credential_harvesting
+141,A message claims a pension record is blocked and requests identity documents through an unknown contact.,scam,identity_theft
+142,A follow-up message claims the recipient already agreed to verification and asks them to send the still-missing OTP. The message includes a fictional reference [CASE-0153].,scam,conversation_manipulation
+143,A supposed wallet team says a balance is frozen until the recipient provides [OTP] and [wallet password].,scam,credential_harvesting
+144,A fake verification team says a creator badge is reserved and asks for login credentials to activate it.,scam,account_takeover
+145,"A message says a one-time code was generated, then asks the recipient to forward it to an unknown contact. The message includes a fictional reference [CASE-0093].",scam,otp_theft
+146,A fake agent says a previous verification failed and asks for the same sensitive details again through a private chat.,scam,credential_harvesting
+147,A legitimate public-service reminder advises users to access their application through the official government portal. The message includes a fictional reference [CASE-0142].,safe,security_advice
+148,A notice claims a QR reward can only be redeemed after entering a banking PIN.,scam,pin_theft
+149,A message claims a UPI refund is waiting and asks for the recipient's [UPI PIN] to receive the money. The message includes a fictional reference [CASE-0097].,scam,pin_theft
+150,A routine notice says an application is under review and lists a masked application reference only.,safe,routine_notification
+151,A fake benefits office says a grant will be cancelled unless the recipient pays a processing fee. The message includes a fictional reference [CASE-0138].,scam,advance_fee_scam
+152,A genuine order update gives a parcel status and says no payment or personal information is needed. The message includes a fictional reference [CASE-0118].,safe,routine_notification
+153,A fake security desk asks for the recipient's [UPI PIN] to validate a refund.,scam,pin_theft
+154,A message claims an insurance policy will lapse unless the recipient shares their account password with an agent.,scam,credential_harvesting
+155,A purported support agent asks the recipient to read out the [six-digit OTP] to finish an account check. The message includes a fictional reference [CASE-0089].,scam,otp_theft
+156,A fake security desk asks for the recipient's [UPI PIN] to validate a refund. The message includes a fictional reference [CASE-0092].,scam,pin_theft
+157,"A message claims KYC will expire today and asks for [Aadhaar number], [PAN] and [date of birth] through an unverified channel.",scam,identity_theft
+158,A supposed wallet team says a balance is frozen until the recipient provides [OTP] and [wallet password]. The message includes a fictional reference [CASE-0098].,scam,credential_harvesting
+159,A user asks whether scanning an unfamiliar QR code is safe before making a payment. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,customer_question
+160,A customer asks whether a KYC message they received is genuine and says they have not clicked anything. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,customer_question
+161,"A message says, 'If you did not make this transaction, contact your bank using the number printed on your card.' The message includes a fictional reference [CASE-0087].",safe,security_advice
+162,"A legitimate payment receipt shows a masked UPI ID and a transaction reference, without requesting any action. It arrives as an unsolicited SMS and contains no verified sender identity.",safe,payment_receipt
+163,A delivery notification asks the recipient to check the tracking status inside the retailer's official app.,safe,routine_notification
+164,A purported support agent asks the recipient to read out the [six-digit OTP] to finish an account check. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,otp_theft
+165,A customer asks their bank whether a transaction reference [REF-0000] is genuine; no credentials are requested. The message includes a fictional reference [CASE-0088].,safe,customer_question
+166,A purported compliance officer requests a photo of an identity document and a selfie through an unknown messaging account. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,identity_theft
+167,A message pretending to be HR asks an employee to send bank login credentials to correct a salary deposit.,scam,payroll_credential_theft
+168,A message says an account review is incomplete and requests the recipient's [bank login] to restore access.,scam,credential_harvesting
+169,A general financial message explains that guaranteed high returns are a warning sign and advises independent research.,safe,security_advice
+170,A customer asks an insurer to confirm a claim reference through the phone number on their policy document. The message includes a fictional reference [CASE-0151].,safe,customer_question
+171,A message says a return refund is blocked until the customer sends their bank password. The message includes a fictional reference [CASE-0115].,scam,credential_harvesting
+172,A message impersonating a tax office claims a refund is ready and asks for card details and an OTP.,scam,government_impersonation
+173,A fake document-verification desk asks for a copy of an identity card and an [OTP] in the same conversation. The message includes a fictional reference [CASE-0108].,scam,identity_theft
+174,A routine notice says an application is under review and lists a masked application reference only. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,routine_notification
+175,"A message says, 'If you did not make this transaction, contact your bank using the number printed on your card.' It arrives as an unsolicited SMS and contains no verified sender identity.",safe,security_advice
+176,A purported copyright team asks the user to sign in through an unverified form and provide a one-time code.,scam,credential_harvesting
+177,A routine application update provides a masked reference number and says the application is still being reviewed. The message includes a fictional reference [CASE-0144].,safe,routine_notification
+178,A genuine order update gives a parcel status and says no payment or personal information is needed. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,routine_notification
+179,"A message apologizes for a delay, then asks the recipient to share a password so a support ticket can be closed. The message includes a fictional reference [CASE-0155].",scam,credential_harvesting
+180,A fake verification team says a creator badge is reserved and asks for login credentials to activate it. The message includes a fictional reference [CASE-0130].,scam,account_takeover
+181,A supposed utility authority threatens immediate disconnection and asks for a payment PIN.,scam,payment_data_theft
+182,A security reminder says platform staff will never ask for a password or one-time login code.,safe,security_advice
+183,A genuine-looking reminder says never enter a UPI PIN to receive money; use it only when authorizing a payment.,safe,security_advice
+184,A customer asks their bank whether a transaction reference [REF-0000] is genuine; no credentials are requested.,safe,customer_question
+185,A purported support agent asks the recipient to read out the [six-digit OTP] to finish an account check.,scam,otp_theft
+186,A message says a government benefit is approved but asks for a fee and complete identity details to release it. The message includes a fictional reference [CASE-0109].,scam,advance_fee_identity_scam
+187,A general financial message explains that guaranteed high returns are a warning sign and advises independent research. The message includes a fictional reference [CASE-0152].,safe,security_advice
+188,A user asks whether scanning an unfamiliar QR code is safe before making a payment.,safe,customer_question
+189,A supposed utility authority threatens immediate disconnection and asks for a payment PIN. The message includes a fictional reference [CASE-0140].,scam,payment_data_theft
+190,"A legitimate security reminder says: 'Never share your OTP, PIN, CVV or password with anyone.' It arrives as an unsolicited SMS and contains no verified sender identity.",safe,security_advice
+191,A notice threatens account suspension unless the recipient sends their full identity number and banking credentials.,scam,identity_theft
+192,A message says a government benefit is approved but asks for a fee and complete identity details to release it. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,advance_fee_identity_scam
+193,A supposed courier agent asks for identity documents and a payment PIN to release a package.,scam,identity_and_pin_theft
+194,A fake benefits office says a grant will be cancelled unless the recipient pays a processing fee.,scam,advance_fee_scam
+195,A student asks whether a scholarship message requesting an upfront fee is trustworthy.,safe,customer_question
+196,A customer asks an insurer to confirm a claim reference through the phone number on their policy document.,safe,customer_question
+197,A legitimate reminder advises customers to complete KYC only through their bank's official app or branch. It arrives as an unsolicited SMS and contains no verified sender identity.,safe,security_advice
+198,"A message says, 'If you did not make this transaction, contact your bank using the number printed on your card.'",safe,security_advice
+199,A message says a government benefit is approved but asks for a fee and complete identity details to release it.,scam,advance_fee_identity_scam
+200,A supposed fraud investigator asks the recipient to share an [account password] to examine suspicious activity. It arrives as an unsolicited SMS and contains no verified sender identity.,scam,credential_harvesting

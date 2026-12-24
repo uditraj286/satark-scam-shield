@@ -1,0 +1,20 @@
+# Names for the 16 KMeans clusters (Phase 2). `type` is one of the 9 app types.
+# `anchor` is a word group that must be common in the cluster. If a rebuild
+# shuffles the cluster numbers, scripts/name_clusters.py stops instead of
+# putting a wrong name on a cluster.
+0:  {name: Mixed money offers and investment, type: other,        anchor: "rs|₹|रुपये|lakh|लाख|paisa|money|\\d{3}"}
+1:  {name: Old UK prize SMS,                type: lottery,        anchor: "claim|prize|won|award|free|win"}
+2:  {name: Part-time job and task scam,     type: job,            anchor: "job|work|earn|kama|daily|जॉब|कमा|नौकरी"}
+3:  {name: Fake traffic challan,            type: other,          anchor: "challan|चालान"}
+4:  {name: Fake refund cashback or reward,  type: other,          anchor: "refund|cashback|reward|claim|rs|रुपये|रिफंड|कैशबैक"}
+5:  {name: OTP theft,                       type: otp,            anchor: "otp|ओटीपी|code|pin"}
+6:  {name: Old UK dating and misc SMS,      type: other,          anchor: "call|txt|text|reply|<url>|<phone>"}
+7:  {name: Friend stuck abroad needs money, type: other,          anchor: "stuck|wallet|फंस"}
+8:  {name: Fake police and digital arrest,  type: digital_arrest, anchor: "police|crime|cbi|case|arrest|fraud|पुलिस|केस|गिरफ्तार|जांच|misuse|officer|warrant|court|khila+f|कोर्ट"}
+9:  {name: Parcel held or customs fee,      type: delivery,       anchor: "parcel|package|deliver|shipment|courier|customs|पार्सल|order"}
+10: {name: Fake bank caller asks card data, type: otp,            anchor: "fraud|फ्रॉड|cvv"}
+11: {name: Wrong address delivery fee,      type: delivery,       anchor: "parcel|package|deliver|courier|address|पार्सल|डिलीवर"}
+12: {name: Lottery and KBC win,             type: lottery,        anchor: "lottery|won|prize|draw|winner|jeet|लॉटरी|इनाम|जीत"}
+13: {name: Instant loan with a fee,         type: loan,           anchor: "loan|fee|लोन|ऋण|फीस"}
+14: {name: Account block or KYC update,     type: kyc,            anchor: "account|bank|kyc|update|खाता|बैंक|केवाईसी|block"}
+15: {name: Electricity cut or bill,         type: bill,           anchor: "power|bijli|electric|बिजली|bill|बिल"}

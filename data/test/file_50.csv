@@ -1,0 +1,51 @@
+id,text,label,language,kind
+1,आपका बैंक KYC आज expire हो रहा है। इस मैसेज में मांगी गई जानकारी किसी अनजान नंबर पर न भेजें; आधिकारिक ऐप में status check करें।,safe,hi,kyc
+2,"आपके खाते में ₹18,450 का debit दिखाया गया है। अगर यह आपने नहीं किया, तो बैंक की official app या कार्ड के पीछे दिए नंबर से संपर्क करें।",safe,hi,bank_alert
+3,Aapka UPI refund pending hai. Refund receive karne ke liye UPI PIN batayein.,scam,hinglish,upi_pin
+4,Your parcel is marked 'address issue'. Check tracking only in the courier company's official app; don't pay an unknown redelivery link.,safe,en,delivery
+5,SIM बंद होने से बचाने के लिए अपना OTP इस WhatsApp नंबर पर भेजें।,scam,hi,sim_otp
+6,Your electricity bill payment is overdue. Please verify the bill in your electricity provider's official app before paying.,safe,en,electricity_bill
+7,"Congratulations! Aapka ₹25,000 cashback approve hua hai. Claim karne ke liye card CVV aur OTP share karein.",scam,hinglish,cashback_card
+8,"Your bank will never ask for your ATM PIN, CVV, password or OTP over a call or message.",safe,en,bank_safety
+9,"आपके PAN में mismatch है। अपना PAN, Aadhaar और बैंक पासवर्ड भेजें ताकि account block न हो।",scam,hi,pan_kyc
+10,Aapka FASTag low balance alert: balance check karne ke liye issuer ki official app kholen.,safe,hinglish,fastag
+11,"Police verification pending hai. Case close karne ke liye abhi ₹4,999 transfer karein.",scam,hinglish,digital_arrest
+12,Your school fee receipt is available in the parent portal. Contact the school office if the amount looks incorrect.,safe,en,school_notice
+13,"Work from home job: daily ₹5,000 guaranteed. Registration fee bhejein aur Aadhaar photo share karein.",scam,hinglish,job_fee
+14,आपका loan application receive हो गया है। Status lender की official website पर application reference से देखें।,safe,hi,loan_status
+15,Your account will be frozen in 30 minutes. Send the six-digit OTP to the 'bank officer' in this chat.,scam,en,otp_theft
+16,Aapka LPG subsidy status update hua hai. Details official gas provider portal par check karein.,safe,hinglish,subsidy
+17,आपकी बिजली काट दी जाएगी। तुरंत इस निजी UPI ID पर payment करें।,scam,hi,electricity_impersonation
+18,Your UPI app may show a collect request. Approve only if you recognize the person and amount; receiving money does not require your PIN.,safe,en,upi_safety
+19,"Aapka parcel customs mein rok diya gaya hai. Release ke liye card number, expiry aur CVV bhejein.",scam,hinglish,courier_card
+20,Your train ticket booking is confirmed. Check PNR status through the official railway app or website.,safe,en,railway
+21,आपका Aadhaar bank account से link नहीं है। अपना OTP और ATM PIN भेजकर linking पूरी करें।,scam,hi,aadhaar_otp_pin
+22,Your insurance premium receipt has been generated. The policy document is available in your insurer's official account.,safe,en,insurance
+23,"RBI ke naam par message: aapka account suspicious hai. Verification ke liye ₹2,000 security deposit bhejein.",scam,hinglish,authority_impersonation
+24,"Your bank's customer-care number should be verified from its official website or your card, not from a forwarded message.",safe,en,bank_safety
+25,Aapka credit card reward expire ho raha hai. Reward unlock karne ke liye netbanking password aur OTP share karein.,scam,hinglish,credential_theft
+26,Your monthly bank statement is ready in the official mobile banking app.,safe,en,bank_statement
+27,"प्रिय ग्राहक, आपका UPI बंद हो जाएगा। तुरंत अपना UPI PIN customer support को बताएं।",scam,hi,upi_pin
+28,Your courier delivery is scheduled for tomorrow. No payment is due according to the order details.,safe,en,delivery
+29,Digital arrest notice: video call par rahiye aur kisi ko mat batayein. Case settle karne ke liye paise transfer karein.,scam,hinglish,digital_arrest
+30,"Aapke account se ₹799 debit hue hain. Agar transaction aapka nahi hai, bank ke official fraud-reporting channel ka use karein.",safe,hinglish,debit_alert
+31,Scholarship confirm ho gayi hai. Release se pehle refundable file fee personal account mein bhejein.,scam,hinglish,scholarship_fee
+32,Your exam admit card has been released. Download it from your institution's official portal.,safe,en,education
+33,KYC team se bol raha hoon. Aapka account verify karne ke liye Aadhaar OTP aur card CVV chahiye.,scam,hinglish,kyc_credential_theft
+34,Aapka FASTag recharge successful hai. Transaction ID app mein available hai.,safe,hinglish,fastag_receipt
+35,"Your loan is pre-approved, no income proof needed. Pay a processing charge to this personal UPI ID to receive funds.",scam,en,loan_advance_fee
+36,Your mobile recharge is successful. Validity and plan details are available in your telecom provider's app.,safe,en,recharge
+37,"Income Tax refund release ke liye PAN, bank password aur OTP WhatsApp par bhejein.",scam,hinglish,tax_impersonation
+38,"A genuine bank employee should not ask you to reveal your OTP, PIN or CVV. End the call if they do.",safe,en,bank_safety
+39,Aapka social media blue tick approve hai. Login password aur recovery code agent ko bhejein.,scam,hinglish,social_account_takeover
+40,"Your UPI payment of ₹350 to a local shop was successful. If you don't recognize it, report it inside your app.",safe,en,upi_receipt
+41,Police cyber cell se bol rahe hain. Aapke naam par case hai; investigation rokne ke liye abhi payment karein.,scam,hinglish,police_impersonation
+42,Your LPG booking has been registered. The delivery status is available through the provider's official service.,safe,en,lpg
+43,"Aapka bank account dormant hone wala hai. Reactivate karne ke liye card ka full number, expiry aur CVV bhejein.",scam,hinglish,card_data_theft
+44,The school will remain closed tomorrow due to a scheduled local holiday. Please confirm through the school's official notice.,safe,en,school_notice
+45,Buyer ne payment bhej diya hai. Refund/receive karne ke liye QR scan karke UPI PIN enter karein.,scam,hinglish,qr_upi_scam
+46,Your FASTag has a low-balance reminder. Recharge using the issuer's official app or bank channel.,safe,en,fastag
+47,"Part-time typing job: pehle security deposit bhejein, phir daily income start hogi. Aadhaar bhi attach karein.",scam,hinglish,job_deposit
+48,Your debit card annual fee was charged. Review the transaction in your bank app and contact the bank through verified channels if needed.,safe,en,card_alert
+49,Aapka pension payment hold hai. Release ke liye ATM PIN aur OTP agent ko batayein.,scam,hinglish,pension_credential_theft
+50,Your parcel is out for delivery. The courier agent may call to confirm availability; do not share any OTP unless it is the official delivery confirmation code in the app.,safe,en,delivery

@@ -1,0 +1,7 @@
+{
+  "classifier_share": 0.6,
+  "suspicious_from": 20,
+  "scam_from": 55,
+  "chosen_on": "val + val from unseen sources",
+  "mean_cost": 0.2107
+}

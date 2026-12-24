@@ -1,0 +1,9 @@
+{
+  "name": "v2",
+  "note": "8,619 messages with the Indian pairs, TF-IDF",
+  "sha256": {
+    "scam_classifier.joblib": "a1ac10fb8f2d2dca797d538c7b150e5c8b6f413bd3e31e48156cd215a17be491",
+    "scam_type.joblib": "638cca03daf20ae2ed5b58f8e9735a3872da6cdb7cf149a33c0d5714d1893743",
+    "combiner.json": "de778bd98158823bd96f4a6640060b8a9f834531bc84a401423c6a872e72c3f7"
+  }
+}

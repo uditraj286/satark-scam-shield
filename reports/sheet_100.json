@@ -1,0 +1,88 @@
+{
+  "all": {
+    "scam_caught": 50,
+    "scam_missed": 0,
+    "false_alarms": 0,
+    "safe_passed": 50,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0
+  },
+  "en": {
+    "scam_caught": 16,
+    "scam_missed": 0,
+    "false_alarms": 0,
+    "safe_passed": 16,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0
+  },
+  "hi": {
+    "scam_caught": 17,
+    "scam_missed": 0,
+    "false_alarms": 0,
+    "safe_passed": 17,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0
+  },
+  "hinglish": {
+    "scam_caught": 17,
+    "scam_missed": 0,
+    "false_alarms": 0,
+    "safe_passed": 17,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0
+  },
+  "full_system": {
+    "all": {
+      "safe": {
+        "scam": 0,
+        "suspicious": 6,
+        "safe": 44
+      },
+      "scam": {
+        "scam": 48,
+        "suspicious": 2,
+        "safe": 0
+      }
+    },
+    "en": {
+      "safe": {
+        "scam": 0,
+        "suspicious": 0,
+        "safe": 16
+      },
+      "scam": {
+        "scam": 15,
+        "suspicious": 1,
+        "safe": 0
+      }
+    },
+    "hi": {
+      "safe": {
+        "scam": 0,
+        "suspicious": 5,
+        "safe": 12
+      },
+      "scam": {
+        "scam": 16,
+        "suspicious": 1,
+        "safe": 0
+      }
+    },
+    "hinglish": {
+      "safe": {
+        "scam": 0,
+        "suspicious": 1,
+        "safe": 16
+      },
+      "scam": {
+        "scam": 17,
+        "suspicious": 0,
+        "safe": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "loaded": 20587,
+  "loaded_by_source": {
+    "mendeley": 5971,
+    "uci": 5574,
+    "scamshield_synthetic": 3720,
+    "anmol": 3000,
+    "ridham": 1068,
+    "ysangam_calls": 743,
+    "indian_telecom_ads": 381,
+    "satark_hard_safe": 90,
+    "satark_digital_arrest": 40
+  },
+  "dropped_too_short": 85,
+  "dropped_label_clash": 0,
+  "dropped_exact_after_masking": 10235,
+  "call_script_different_lines": 41,
+  "dropped_repeated_call_scripts": 620,
+  "dropped_near_duplicate": 1228,
+  "near_pairs_with_different_labels_kept": 32,
+  "final": 8419,
+  "groups": 6863,
+  "largest_group": 28,
+  "by_language_label": {
+    "en/safe": 5297,
+    "en/scam": 701,
+    "en/spam": 701,
+    "hi/safe": 336,
+    "hi/scam": 272,
+    "hinglish/safe": 608,
+    "hinglish/scam": 498,
+    "hinglish/spam": 6
+  },
+  "by_source_label": {
+    "anmol/safe": 776,
+    "anmol/scam": 403,
+    "indian_telecom_ads/spam": 292,
+    "mendeley/safe": 4711,
+    "mendeley/scam": 317,
+    "mendeley/spam": 397,
+    "ridham/safe": 531,
+    "ridham/scam": 537,
+    "satark_digital_arrest/scam": 40,
+    "satark_hard_safe/safe": 90,
+    "scamshield_synthetic/safe": 51,
+    "scamshield_synthetic/scam": 87,
+    "uci/safe": 57,
+    "uci/spam": 18,
+    "ysangam_calls/safe": 25,
+    "ysangam_calls/scam": 87
+  },
+  "by_split_label": {
+    "holdout/safe": 624,
+    "holdout/scam": 147,
+    "holdout/spam": 71,
+    "train/safe": 4993,
+    "train/scam": 1177,
+    "train/spam": 565,
+    "val/safe": 624,
+    "val/scam": 147,
+    "val/spam": 71
+  },
+  "by_kind_language": {
+    "real/en": 5784,
+    "real/hinglish": 8,
+    "synthetic/en": 915,
+    "synthetic/hi": 608,
+    "synthetic/hinglish": 1104
+  },
+  "scam_types_known": {
+    "unlabelled": 809,
+    "bill": 101,
+    "delivery": 95,
+    "job": 82,
+    "lottery": 81,
+    "kyc": 81,
+    "loan": 76,
+    "otp": 75,
+    "digital_arrest": 40,
+    "other": 31
+  }
+}

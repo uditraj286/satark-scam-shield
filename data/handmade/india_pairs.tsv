@@ -1,0 +1,201 @@
+pair_id	split	language	label	scam_type	text
+0	train	en	scam	kyc	Your KYC information is incomplete. Reply with your full name, date of birth, PAN and Aadhaar number to keep the account active.
+0	train	en	safe		Your periodic KYC is due by 31 March. Please visit any branch with your documents. We do not collect details over SMS.
+1	train	hi	scam	kyc	प्रिय ग्राहक, आपका पैन बैंक खाते से लिंक नहीं है। आज शाम तक इस नंबर पर आधार की फोटो भेजें, वरना खाता फ्रीज होगा: 98765 43210
+1	train	hi	safe		प्रिय ग्राहक, आपका पैन आपके खाते से लिंक हो गया है। अब कुछ करने की ज़रूरत नहीं है।
+2	train	hinglish	scam	kyc	Sir main bank ke KYC department se Rohit bol raha hu, aapka account hold pe hai, Aadhaar aur PAN number bata dijiye main abhi chalu kar deta hu
+2	train	hinglish	safe		Aapki KYC branch mein complete ho gayi hai. Passbook agle kaam ke din le sakte hain. Dhanyavaad.
+3	val	en	scam	kyc	FASTag of your vehicle will be blacklisted tonight due to KYC failure. Complete it at http://fastag-kyc-verify.example/now
+3	val	en	safe		FASTag: Rs 85 deducted at Kherki Daula toll plaza at 09:12. Balance Rs 415.
+4	test	hi	scam	kyc	आपके वॉलेट की KYC समाप्त हो गई है। चालू रखने के लिए हमारे अधिकारी को कॉल करें और स्क्रीन पर दिखा कोड बताएं। 98765 43210
+4	test	hi	safe		आपके वॉलेट में ₹500 जोड़े गए। नया बैलेंस ₹742 है। लेनदेन की सूची ऐप में देखें।
+5	train	hinglish	scam	kyc	Aadhaar biometric 24 ghante mein deactivate ho jayega. Link kholo aur Aadhaar, mobile aur bank ka naam bharo http://aadhaar-active.example
+5	train	hinglish	safe		Aapka Aadhaar address update request darj ho gaya hai. Status aap Aadhaar centre ya official site par dekh sakte hain.
+6	train	en	scam	kyc	Dear pensioner, your life certificate is rejected. Send PPO number, account number and date of birth to restart your pension this month.
+6	train	en	safe		Dear pensioner, please submit your life certificate at your bank branch or post office before 30 November.
+7	train	hi	scam	kyc	आपका डीमैट खाता नॉमिनी न होने से बंद हो रहा है। इस फॉर्म में पासवर्ड और पैन भरकर तुरंत चालू करें: http://demat-nominee.example
+7	train	hi	safe		आपके डीमैट खाते में नॉमिनी जुड़ गया है। अगर यह आपने नहीं किया, तो ऐप में शिकायत दर्ज करें।
+8	val	hinglish	scam	kyc	Ration card ki e-KYC nahi hui to is mahine ka anaaj band. Ghar baithe karwane ke liye Rs 50 aur Aadhaar photo WhatsApp karein
+8	val	hinglish	safe		Ration card e-KYC ke liye apni dukaan par aayein. Yeh seva muft hai, samay subah 9 se 1 baje tak.
+9	test	en	scam	kyc	Your net banking profile will expire today. Log in here with your customer ID and password to renew it: http://netbanking-renew.example
+9	test	en	safe		You logged in to net banking from a new device at 10:42 am. If this was not you, call the number on your card.
+10	train	hi	scam	kyc	गैस सब्सिडी रुक गई है। बैंक खाता और आधार नंबर इस व्हाट्सऐप पर भेजें, सब्सिडी दो घंटे में आ जाएगी।
+10	train	hi	safe		आपकी गैस सब्सिडी ₹200 आपके बैंक खाते में जमा कर दी गई है।
+11	train	hinglish	scam	kyc	Aapka SIM KYC pending hai, number 2 ghante mein band ho jayega. Customer care executive ko abhi call karein 98765 43210
+11	train	hinglish	safe		Aapka SIM swap request mila hai. Agar aapne nahi kiya to turant hamare store par aayein ya 198 par call karein.
+12	train	en	scam	otp	I sent a six digit code to your phone by mistake. Please forward it to me, my delivery is waiting.
+12	train	en	safe		Your code for signing in is 604118. It works for 10 minutes. Nobody from our team will ask you for it.
+13	val	hi	scam	otp	आपका कार्ड किसी ने इस्तेमाल किया है। लेनदेन रोकने के लिए अभी आया हुआ ओटीपी मुझे बता दीजिए।
+13	val	hi	safe		₹1,240 का भुगतान आपके कार्ड से हुआ। अगर आपने नहीं किया, तो कार्ड के पीछे लिखे नंबर पर कॉल करें।
+14	test	hinglish	scam	otp	OLX se bol raha hu, sofa pasand aaya. QR bhej raha hu, scan karke PIN daalo to paisa aapke khate mein aa jayega
+14	test	hinglish	safe		Bhai sofa abhi bhi available hai kya? Kal shaam ko dekhne aa sakta hu, cash de dunga.
+15	train	en	scam	otp	Your credit card reward points worth Rs 7,850 lapse tonight. Enter card number and CVV to turn them into cash: http://card-points-cash.example
+15	train	en	safe		Your credit card statement is ready. Total due Rs 6,320, due date 5 January. View it in the app.
+16	train	hi	scam	otp	क्रेडिट कार्ड की लिमिट बढ़ाने के लिए कार्ड के आगे और पीछे की फोटो भेजें और आने वाला कोड बताएं।
+16	train	hi	safe		आपके अनुरोध पर क्रेडिट कार्ड की लिमिट ₹60,000 कर दी गई है। बदलाव ऐप में देख सकते हैं।
+17	train	hinglish	scam	otp	Galti se aapke UPI pe 2000 bhej diye bhaiya, yeh request accept karke PIN daal do, wapas aa jayenge
+17	train	hinglish	safe		Bhaiya maine aapko 2000 UPI kar diye hain, ek baar check karke bata dena.
+18	val	en	scam	otp	We are upgrading ATM cards to chip cards. Tell our agent the 16 digits, expiry and PIN to avoid a charge.
+18	val	en	safe		Your new debit card has been sent by Speed Post. Set the PIN yourself at any ATM. Do not tell the PIN to anyone.
+19	test	hi	scam	otp	व्हाट्सऐप बंद होने वाला है। चालू रखने के लिए अभी मिले 6 अंकों का कोड इस चैट में लिखें।
+19	test	hi	safe		व्हाट्सऐप का नया अपडेट आ गया है। ऐप स्टोर से अपडेट कर लें, नए स्टिकर भी मिले हैं।
+20	train	hinglish	scam	otp	Petrol pump cashback mila hai 300 ka. Collect request aayi hogi, usme UPI PIN daalte hi paisa jama ho jayega
+20	train	hinglish	safe		Aapne petrol pump par UPI se 300 rupaye diye. Transaction safal raha.
+21	train	en	scam	otp	Hello, I am from the refund team. Open the payment app, press Pay, type 4,999 as the refund code and enter your PIN.
+21	train	en	safe		Your refund of Rs 499 has been started. It will reach your account in 5 to 7 working days. Nothing is needed from you.
+22	train	hi	scam	otp	बैंक सर्वर अपडेट हो रहा है। सेवा जारी रखने के लिए यूज़र आईडी, पासवर्ड और ओटीपी एसएमएस से भेजें।
+22	train	hi	safe		रविवार रात 1 से 4 बजे तक बैंक की ऑनलाइन सेवाएं रखरखाव के कारण बंद रहेंगी। असुविधा के लिए खेद है।
+23	val	hinglish	scam	otp	Insta pe tumhara account report hua hai, bachane ke liye jo code aaya hai woh mujhe screenshot bhejo jaldi
+23	val	hinglish	safe		Insta pe naya reel dekha tumhara, bahut mast tha! Kal college mein milte hain.
+24	test	en	scam	otp	Scan this QR code to receive your army canteen payment. After the scan, approve with your UPI PIN.
+24	test	en	safe		Scan the QR at the counter to pay for lunch. The token number will show on the board.
+25	train	hi	scam	otp	आपके खाते से 9,999 रुपये कटने वाले हैं। रोकने के लिए 1 दबाएं और फिर अपना एटीएम पिन डालें।
+25	train	hi	safe		आपके खाते से 999 रुपये का बीमा प्रीमियम 5 तारीख को कटेगा। कृपया खाते में पैसे रखें।
+26	train	hinglish	scam	digital_arrest	Bhai saab main Mumbai customs se Inspector Rane, aapke naam ke parcel mein passport aur nasha mila hai. Skype pe aaiye, kisi ko batana nahi
+26	train	hinglish	safe		Customs office mein aapke parcel ki duty receipt ban gayi hai. Post office se receipt dikha kar parcel le lijiye.
+27	train	en	scam	digital_arrest	This is the Supreme Court registry. A non-bailable warrant is issued against you. Join the video hearing now and keep Rs 80,000 ready as security.
+27	train	en	safe		The next hearing in your case is on 14 January at 10:30 am in court room 4. Your lawyer has been informed.
+28	val	hi	scam	digital_arrest	आपके मोबाइल नंबर से अश्लील मैसेज भेजे गए हैं। दूरसंचार विभाग से बोल रहा हूँ, बयान के लिए वीडियो कॉल पर अकेले आइए।
+28	val	hi	safe		दूरसंचार विभाग की सलाह: अनजान अंतरराष्ट्रीय कॉल से सावधान रहें। शक हो तो चक्षु पोर्टल पर शिकायत करें।
+29	test	hinglish	scam	digital_arrest	ED officer bol raha hu, aapke account se 68 lakh ka hawala hua hai. Jab tak jaanch chale camera on rakho, paisa RBI ke khate mein daalo
+29	test	hinglish	safe		Aaj ED ne ek hawala case mein teen jagah chhapa maara, news channel par dikha rahe the.
+30	train	en	scam	digital_arrest	Your son has been caught with drugs near his college. I am the station officer. Pay now and I will not write the FIR. Do not call him.
+30	train	en	safe		Your son was absent from the first class today. Please send a leave note to the class teacher.
+31	train	hi	scam	digital_arrest	मैं साइबर सेल से हूँ। आपने जो वीडियो देखा वह गैरकानूनी है। दो घंटे में 15,000 रुपये न दिए तो पुलिस घर आएगी।
+31	train	hi	safe		साइबर सेल आज स्कूल में ऑनलाइन सुरक्षा पर बात करेगी। सभी छात्र 11 बजे हॉल में आएं।
+32	train	hinglish	scam	digital_arrest	Aap digital custody mein ho. Room se bahar nahi jaana, phone charge pe rakho, har ghante selfie bhejo. FD todkar verification amount jama karo
+32	train	hinglish	safe		Hostel ke niyam: raat 10 baje ke baad room se bahar nahi jaana. Koi dikkat ho to warden ko phone karein.
+33	val	en	scam	digital_arrest	Income Tax raid team here. Your PAN is linked to 14 shell companies. Stay on this line and transfer your savings to the government audit account.
+33	val	en	safe		Your income tax return for this year has been processed. The refund, if any, will go to your bank account on record.
+34	test	hi	scam	digital_arrest	आपका आधार आतंकी के बैंक खाते में मिला है। एनआईए अधिकारी आपसे बात करेंगे, फोन काटा तो तुरंत गिरफ्तारी होगी।
+34	test	hi	safe		कल शाम थाने में किराएदार सत्यापन का फॉर्म जमा कर देना। साथ में आधार की कॉपी ले जाना।
+35	train	hinglish	scam	digital_arrest	Aapne jis ladki se video call ki thi usne case kar diya hai. Main YouTube se bol raha hu, video hatane ke 21,500 lagenge warna sab dekhenge
+35	train	hinglish	safe		YouTube par hamara school function ka video upload ho gaya hai, link class group mein daal diya.
+36	train	en	scam	digital_arrest	Notice from the National Crime Bureau: your device was used for illegal downloads. Pay the penalty of Rs 29,000 in one hour to unlock the browser.
+36	train	en	safe		Your browser was updated last night. Restart it to finish installing the update.
+37	train	hi	scam	digital_arrest	कोर्ट से समन जारी हुआ है। नोटिस देखने के लिए यह फाइल इंस्टॉल करें: http://ecourt-notice.example/summon.apk
+37	train	hi	safe		आपकी तारीख 20 जनवरी को है। केस की स्थिति ई-कोर्ट की आधिकारिक वेबसाइट पर देख सकते हैं।
+38	val	hinglish	scam	digital_arrest	Madam aapki beti hamare paas hai, police case ban raha hai. Awaaz suno ro rahi hai. 50 hazaar abhi UPI karo tabhi chhodenge
+38	val	hinglish	safe		Madam aapki beti ki school bus 15 minute late hai, traffic zyada hai. Sab bachche theek hain.
+39	test	en	scam	job	Work from your phone. Rate hotels on a map, earn Rs 150 per rating. After 5 free tasks you must buy a prepaid task to unlock your earnings.
+39	test	en	safe		We visited your hotel last week and loved it. I have left a five star rating with photos.
+40	train	hi	scam	job	विदेश में ड्राइवर की नौकरी, वेतन 1.5 लाख महीना। वीज़ा के लिए आज ही 18,000 रुपये जमा करें, सीट सीमित है।
+40	train	hi	safe		ड्राइवर पद के लिए आपका टेस्ट सोमवार सुबह 9 बजे डिपो में है। लाइसेंस साथ लाएं। कोई शुल्क नहीं है।
+41	train	hinglish	scam	job	Telegram channel join karo, sirf video like karne ke 50 rupaye. Shaam tak 3000 pakka, pehle 500 ka VIP plan lena hoga
+41	train	hinglish	safe		Telegram group mein kal ke test ka syllabus daal diya hai, sab log dekh lena.
+42	train	en	scam	job	Congratulations, you are selected at a leading airline without interview. Send Rs 3,200 for uniform and training kit by today.
+42	train	en	safe		Your interview for the cabin crew role is on Thursday at 11 am at our office. Please carry two photos and your resume.
+43	val	hi	scam	job	घर बैठे पेंसिल पैक करें और हफ्ते के 12,000 कमाएं। माल भेजने से पहले 1,500 रुपये सिक्योरिटी दें।
+43	val	hi	safe		पैकिंग विभाग में दो लोगों की ज़रूरत है। फैक्ट्री में आकर मैनेजर से मिलें, वेतन 14,000 महीना।
+44	test	hinglish	scam	job	Data entry ka kaam aapne time pe nahi kiya, agreement ke hisaab se 6,800 penalty bharo warna legal notice ghar aayega
+44	test	hinglish	safe		Data entry ka kaam kal tak bhej dena please, agar time chahiye ho to bata dena koi dikkat nahi.
+45	train	en	scam	job	Your resume is shortlisted for a government clerk post through special quota. Officer needs Rs 25,000 to confirm. Keep this confidential.
+45	train	en	safe		Admit cards for the clerk examination are now available. Download yours from the commission's official site.
+46	train	hi	scam	job	अमेज़न पर प्रोडक्ट बूस्ट करने का पार्ट टाइम काम। पहले वॉलेट में 1,000 डालें, 1,400 तुरंत वापस मिलेंगे।
+46	train	hi	safe		अमेज़न से मंगाई किताब आ गई है, मैंने तुम्हारी मेज़ पर रख दी है।
+47	train	hinglish	scam	job	Bank mein seedhi bharti chal rahi hai, exam nahi hoga. HR ko 4,500 processing bhejo aur joining letter WhatsApp pe pao
+47	train	hinglish	safe		Bank exam ka form bharne ki last date 28 hai. Fees official site par hi bharna, kisi agent ko mat dena.
+48	val	en	scam	job	Be a mystery shopper. We send you money, you buy gift cards and send us the codes. You keep 20 percent.
+48	val	en	safe		I bought a gift card for mom's birthday. Shall we give it to her together on Sunday?
+49	test	hi	scam	delivery	इंडिया पोस्ट: अधूरा पता होने से आपका पैकेट गोदाम में है। 12 घंटे में पता बदलें और 25 रुपये दें: http://indiapost-address.example
+49	test	hi	safe		इंडिया पोस्ट: आपका स्पीड पोस्ट आज आपके डाकघर पहुँच गया है। डाकिया कल पहुँचाएगा।
+50	train	hinglish	scam	delivery	Courier wala bol raha hu, aapka parcel wapas ja raha hai. *401* laga kar yeh number dial karo to address confirm ho jayega
+50	train	hinglish	safe		Courier wala bol raha hu, gate ke bahar khada hu. Aap niche aa jaoge ya guard ko de du?
+51	train	en	scam	delivery	Customs has detained a gift sent from London in your name. Clear it by paying Rs 34,500 to the agent's account today.
+51	train	en	safe		Your international order has cleared customs and is on the way to Pune. Expected delivery is Friday.
+52	train	hi	scam	delivery	आपका ऑर्डर कैंसल करने के लिए यह ऐप डाउनलोड करें और डिलीवरी एजेंट को स्क्रीन दिखाएं, रिफंड तुरंत होगा।
+52	train	hi	safe		आपका ऑर्डर कैंसल हो गया है। पैसे तीन दिन में उसी खाते में लौट आएंगे।
+53	val	hinglish	scam	delivery	Cash on delivery ka parcel aaya hai 1,499 ka, aapke bete ne mangaya hai. Kholna mana hai, pehle paisa do
+53	val	hinglish	safe		Aapka cash on delivery parcel kal aayega, 649 rupaye tayyar rakhna. Khol kar dekh sakte ho.
+54	test	en	scam	delivery	Your package could not be delivered twice. Reschedule for a small fee of Rs 5 using your debit card: http://redelivery-slot.example
+54	test	en	safe		We missed you today. Your package will be brought again tomorrow between 10 am and 2 pm. No fee is needed.
+55	train	hi	scam	delivery	पार्सल में प्रतिबंधित सामान मिला है। मामला रफा-दफा करने के लिए कूरियर मैनेजर को 8,000 रुपये भेजें।
+55	train	hi	safe		पार्सल का डिब्बा थोड़ा दबा हुआ था, पर अंदर का सामान ठीक है। धन्यवाद।
+56	train	hinglish	scam	delivery	Aapka lucky parcel Dubai se aaya hai, iPhone hai. Clearance ke 2,999 bhej do, photo bhi bhej raha hu
+56	train	hinglish	safe		Aapka phone cover dispatch ho gaya hai, tracking ID app mein mil jayegi.
+57	train	en	scam	bill	Your electricity supply will be cut at 9:30 pm because last month's bill was not updated. Call the electricity officer at 98765 43210.
+57	train	en	safe		Your electricity bill for December is Rs 1,184, due on 6 January. Pay in the official app or at any bill counter.
+58	val	hi	scam	bill	पाइप गैस कनेक्शन आज बंद होगा, बकाया अपडेट नहीं है। अधिकारी से बात करें और बताया गया ऐप इंस्टॉल करें। 98765 43210
+58	val	hi	safe		कल सुबह 10 से 12 बजे गैस पाइप की जाँच होगी। हमारे कर्मचारी पहचान पत्र के साथ आएंगे।
+59	test	hinglish	scam	bill	Aapke bijli meter mein gadbadi pakdi gayi hai, 12,000 jurmana hai. Abhi 4,000 de do to case yahin khatam
+59	test	hinglish	safe		Bijli meter ki reading le li gayi hai, 212 unit. Bill do din mein aa jayega.
+60	train	en	scam	bill	Traffic challan pending for your vehicle. Pay now or your licence will be cancelled: http://echallan-pay.example/challan.apk
+60	train	en	safe		A challan of Rs 500 was issued for your vehicle for a red light. View and pay it only on the Parivahan website.
+61	train	hi	scam	bill	पानी का बिल जमा नहीं हुआ। कनेक्शन बचाने के लिए 10 रुपये इस लिंक से भरें और कार्ड की जानकारी दें: http://jal-bill.example
+61	train	hi	safe		पानी का बिल ₹340 जमा हो गया है। रसीद नंबर 5512 है।
+62	train	hinglish	scam	bill	Mobile bill zyada aa gaya hai, refund ke liye screen share app daalo main system se theek kar deta hu
+62	train	hinglish	safe		Is mahine ka mobile bill 399 hai, auto pay se 8 tareekh ko kat jayega.
+63	val	en	scam	bill	Property tax notice: 60 percent waiver ends in one hour. Pay the officer by UPI and send him the screenshot.
+63	val	en	safe		Property tax for this year can be paid till 31 March at the municipal office or on the city website.
+64	test	hi	scam	bill	डिश टीवी का कनेक्शन बंद हो रहा है। कस्टमर केयर को फोन करके कार्ड नंबर बताएं, 50% छूट मिलेगी।
+64	test	hi	safe		आपका डिश टीवी रिचार्ज हो गया है। अगली तारीख 22 जनवरी है।
+65	train	hinglish	scam	bill	Broadband wale hain, aapka plan expire hai. 2 rupaye ka test payment karo aur jo OTP aaye woh bata do
+65	train	hinglish	safe		Broadband aaj dopahar 2 se 3 band rahega, line ka kaam chal raha hai. Uske baad theek ho jayega.
+66	train	en	scam	loan	Get Rs 5 lakh in 10 minutes with no papers. Pay only Rs 2,150 as insurance before the money is released.
+66	train	en	safe		Your home loan application is under review. The branch will call you in for the documents next week.
+67	train	hi	scam	loan	लोन नहीं चुकाया तो तुम्हारी गंदी फोटो बनाकर सबको भेज देंगे। एक घंटे में 7,000 डालो।
+67	train	hi	safe		आपकी लोन किस्त ₹3,200 की तारीख 5 है। खाते में पैसे रखें। मदद के लिए शाखा से मिलें।
+68	val	hinglish	scam	loan	Bina CIBIL ke personal loan pass ho gaya hai, sirf GST ke 1,850 jama karo, paisa 5 minute mein khate mein
+68	val	hinglish	safe		Aapka personal loan close ho gaya hai. NOC branch se le sakte hain ya app se download karein.
+69	test	en	scam	loan	PM loan scheme: you are approved for Rs 2 lakh at 1 percent. Send Aadhaar, PAN, bank passbook and Rs 999 file charge.
+69	test	en	safe		A government loan camp for small shops is on Saturday at the block office. Entry and forms are free.
+70	train	hi	scam	loan	इस ऐप से तुरंत लोन लें। इंस्टॉल करते समय कॉन्टैक्ट और गैलरी की अनुमति देना ज़रूरी है: http://jaldi-loan.example/app.apk
+70	train	hi	safe		शिक्षा लोन के लिए कॉलेज का दाखिला पत्र और फीस की रसीद शाखा में जमा करें।
+71	train	hinglish	scam	loan	Aapne loan liya tha 3000 ka, ab 9000 do nahi to contact list mein sabko chor bata denge
+71	train	hinglish	safe		Bhai woh 3000 jo udhaar liye the, salary aate hi 1 tareekh ko de dunga. Thanks yaar.
+72	train	en	scam	loan	Your loan is approved but the account number is wrong. Pay a 10 percent correction fee and the full amount will be released today.
+72	train	en	safe		We could not verify the account number on your loan form. Please correct it at the branch with a cancelled cheque.
+73	val	hi	scam	loan	आपकी दादी के नाम किसान लोन माफ हुआ है। माफी के लिए खाते का ओटीपी और 500 रुपये चाहिए।
+73	val	hi	safe		किसान क्रेडिट कार्ड नवीनीकरण के लिए 15 तारीख तक बैंक आएं। ज़मीन के कागज़ साथ लाएं।
+74	test	hinglish	scam	loan	Credit card ka bill hum 40% off pe settle kara denge, bas card details aur 2,500 advance de do
+74	test	hinglish	safe		Credit card ka bill 4,210 hai, due date 12. App se full payment kar dena to byaj nahi lagega.
+75	train	en	scam	lottery	Your number won Rs 25 lakh in the KBC WhatsApp draw. Contact manager Rana Pratap and pay the tax of Rs 12,500 to collect the cheque.
+75	train	en	safe		Our quiz team won second prize in the inter-school contest. The certificate will be given on Monday.
+76	train	hi	scam	lottery	बधाई हो! स्क्रैच कार्ड में आपने स्कूटी जीती है। आरसी और बीमा के 6,500 रुपये भेजें, गाड़ी घर पहुँचेगी।
+76	train	hi	safe		स्कूटी की सर्विस हो गई है। शाम 6 बजे तक गैरेज से ले जाएं, बिल 850 रुपये है।
+77	train	hinglish	scam	lottery	Meesho lucky winner aap bane hain! Car ya 9 lakh cash chuno, registration ke 1,100 abhi bhejo
+77	train	hinglish	safe		Meesho se kurta mangaya tha, size chhota nikla to return kar diya. Paise wapas aa gaye.
+78	val	en	scam	lottery	You are the 10,00,000th visitor. Spin the wheel to get a free phone, then share this with 20 WhatsApp friends and fill in your card.
+78	val	en	safe		The spin wheel at our school fair costs Rs 20 a turn. All money goes to the library.
+79	test	hi	scam	lottery	प्रधानमंत्री लकी योजना में आपका नाम निकला है। 3 लाख पाने के लिए बैंक पासबुक और 1,200 रुपये भेजें।
+79	test	hi	safe		पंचायत में योजना की सूची लगी है। अपना नाम देख लें, कोई पैसा नहीं लगता।
+80	train	hinglish	scam	lottery	Jio 28 din ka free recharge de raha hai sabko, link kholo aur 10 group mein bhejo tabhi milega http://free-recharge.example
+80	train	hinglish	safe		Jio ka 28 din wala recharge kar diya hai maine tumhare number pe, 299 lage.
+81	train	en	scam	lottery	A foreign lottery has picked your email address. You receive 500,000 pounds. Send passport copy and transfer charges to the claims agent.
+81	train	en	safe		The housing society draw for parking slots is on Sunday at 5 pm in the club house. All flat owners may attend.
+82	train	hi	scam	lottery	दिवाली धमाका: आपका मोबाइल नंबर चुना गया है, सोने का सिक्का मुफ्त। डिलीवरी के 799 रुपये पहले दें।
+82	train	hi	safe		दिवाली की छुट्टियां 6 से 10 नवंबर तक हैं। सभी को शुभकामनाएं।
+83	val	hinglish	scam	other	Humare stock group mein roz upper circuit wale share milte hain. Institutional account mein paisa daalo, 15 din mein double, nikalne pe tax lagega
+83	val	hinglish	safe		Share bazaar aaj 200 point gira. Papa keh rahe the abhi ruk kar dekhna chahiye.
+84	test	en	scam	other	Hi, wrong number? I am Lisa from Singapore. You seem kind. My uncle teaches me gold trading, I can help you earn 30 percent a week.
+84	test	en	safe		Hi, sorry, wrong number. I was trying to reach the dentist. Have a good day.
+85	train	hi	scam	other	यह ट्रेडिंग ऐप केवल चुनिंदा लोगों के लिए है। 50,000 लगाओ, रोज़ 5% पक्का। पैसा निकालने के लिए पहले 18% टैक्स जमा करो।
+85	train	hi	safe		म्यूचुअल फंड में ₹1,000 की एसआईपी जमा हो गई है। निवेश बाज़ार के जोखिम पर निर्भर है।
+86	train	hinglish	scam	other	Crypto mining machine kiraye pe lo, 5000 lagao mahine ke 20000 pakke. Seniors bhi kama rahe hain, do dost jodo to bonus
+86	train	hinglish	safe		Computer lab ki do machine kharab hain, sir ne kaha kal tak theek ho jayengi.
+87	train	en	scam	other	A famous minister explains in this video how Rs 21,000 becomes Rs 6 lakh in a month. Register before the government closes the platform.
+87	train	en	safe		The finance minister will present the budget on 1 February at 11 am. It will be shown live on TV.
+88	val	hi	scam	other	आईपीओ में पक्का अलॉटमेंट दिलाएंगे। पैसे हमारी कंपनी के खाते में भेजें, मुनाफे का 10% हमारा।
+88	val	hi	safe		आपको इस आईपीओ में शेयर नहीं मिले। रोके गए पैसे आपके खाते में खोल दिए गए हैं।
+89	test	hinglish	scam	other	Gold scheme mein 11 mahine paisa do aur sona double. Chitthi nahi milegi, bharose ka kaam hai, aaj hi 10,000 do
+89	test	hinglish	safe		Jeweller ke yahan se chain theek ho kar aa gayi hai, bill 450 ka bana.
+90	train	en	scam	other	Our betting tips never fail. Deposit Rs 2,000 for tonight's match and take home Rs 20,000. Withdraw after one more deposit.
+90	train	en	safe		Tonight's match starts at 7:30 pm. Are you coming to my place to watch it?
+91	train	hi	scam	other	गेमिंग ऐप में आपने 48,000 जीते हैं, पर खाता लॉक है। खोलने के लिए 5,000 रिचार्ज करें।
+91	train	hi	safe		गेम का लेवल 48 पार कर लिया! कल स्कूल में दिखाता हूँ।
+92	train	hinglish	scam	other	Mummy mera phone toot gaya, yeh dost ka number hai. Hospital mein 18,000 bharne hain, is UPI pe bhej do, call mat karna awaaz nahi aayegi
+92	train	hinglish	safe		Mummy mera phone ki battery khatam ho rahi hai, dost ke number se message kar raha hu. 7 baje tak ghar aa jaunga.
+93	val	en	scam	other	Hi, this is your principal. I am in a meeting. Buy five gift cards of Rs 1,000 and send me the codes. I will pay you back.
+93	val	en	safe		Hi, this is the principal's office. The staff meeting has moved to 3 pm in the library.
+94	test	hi	scam	other	शादी का कार्ड देखने के लिए फाइल खोलें, आप ज़रूर आइएगा: http://shaadi-card.example/invitation.apk
+94	test	hi	safe		15 फरवरी को बहन की शादी है। कार्ड की फोटो भेज रहा हूँ, परिवार के साथ आना।
+95	train	hinglish	scam	other	Chacha main Rahul, awaaz pehchani? Accident kar diya hai, saamne wala case karega. Papa ko mat batana, 35 hazaar abhi bhejo
+95	train	hinglish	safe		Chacha main Rahul, main theek se pahunch gaya hu. Papa ko bata dena, raat ko phone karunga.
+96	train	en	scam	other	Your SIM will be upgraded to 5G. Send the SMS code SIM followed by the 20 digit number our agent gives you, and stay offline for 2 hours.
+96	train	en	safe		5G is now available in your area. If your phone supports it, turn it on in settings. No new SIM is needed.
+97	train	hi	scam	other	छात्रवृत्ति के 48,000 मंज़ूर हो गए हैं। खाते में लेने के लिए माता-पिता का एटीएम कार्ड नंबर और पिन बताएं।
+97	train	hi	safe		छात्रवृत्ति का फॉर्म स्कूल कार्यालय में मिल रहा है। आखिरी तारीख 31 जनवरी है।
+98	val	hinglish	scam	other	Army officer hu, flat kiraye pe chahiye. Advance bhejne se pehle verification ke liye aap 1 rupya bhejo, phir 20,000 ki request accept karo
+98	val	hinglish	safe		Flat ka kiraya 14,000 hai aur ek mahine ka advance. Kal shaam ko aakar dekh lijiye.
+99	test	en	scam	other	Flood relief fund: send your donation to this personal UPI ID today, your photo will be posted on the government page.
+99	test	en	safe		The school is collecting blankets and dry food for flood relief. Drop them at the front gate by Friday.

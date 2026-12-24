@@ -1,0 +1,290 @@
+# Red-flag rules. Weight 0 to 1 = how strongly one flag points to a scam.
+# Weights were set by hand (judgement), then checked on the training split only.
+#   patterns   regex, not case sensitive. {MONEY} etc. come from `macros`.
+#   negatable  "do NOT share OTP" must not fire.
+#   not_near   skip the match if this appears close to it.
+#   type       scam type this flag points to.
+macros:
+  MONEY: '(?:(?:rs\.?|inr|₹|रु\.?)\s?\d[\d,.]{0,14}|(?<![\d,.])\d[\d,.]{0,14}\s?(?:rs\b|rupees|rupaye|rupay|lakh|crore|hazaa?r|रुपये|रुपए|रुपयों|लाख|हजार|हज़ार|करोड़))'
+  SECRET: '(?:\botp\b|one[- ]time (?:password|passcode|pin|code|verification code)|\b(?:verification|security|login|authentication|sms) code\b|\bpasscode\b|\b(?:upi|atm|m)?[- ]?pin\b(?! ?code)|\bcvv\b|\bpassword\b|card (?:number|details)|bank details|account details|ओटीपी|ओ\.टी\.पी|पिन(?! ?कोड)|पासवर्ड|सीवीवी|कार्ड नंबर|बैंक डिटेल)'
+  CODE: '(?:\botp\b|one[- ]time (?:password|passcode|pin|code|verification code)|\b(?:\w+ )?(?:verification|security|login|authentication|sms) code\b|ओटीपी|ओ\.टी\.पी)'
+  CREDS: '(?:\b(?:recovery|authentication|authorization) (?:\w+ )?code\b|\b(?:login|recovery|authentication|sign-?in) (?:information|details)\b|\bcredentials\b)'
+  AUTHORITY: '(?:\bcbi\b|\bed\b(?= )|enforcement directorate|crime branch|cyber ?(?:crime|cell|police)|narcotics|\bncb\b|customs|\btrai\b|\bpolice\b|income tax|supreme court|\brbi\b|सीबीआई|ईडी|पुलिस|साइबर|क्राइम ब्रांच|कस्टम|नारकोटिक्स|ट्राई|आयकर|सुप्रीम कोर्ट|प्रवर्तन निदेशालय|आरबीआई|pravartan nideshalay)'
+  THREAT: '(?:digital(?:ly)? arrest|arrest|warrant|money laundering|\bfir\b|illegal|drugs|legal action|(?:case|mukadma) (?:darj|register|filed|file)|giraft?aa?r|jail|misuse|pakda|डिजिटल अरेस्ट|गिरफ्तार|गिरफ़्तार|वारंट|मनी लॉन्ड्रिंग|मुकदमा|एफआईआर|अवैध|ड्रग्स|जेल|केस दर्ज|complaints? against you|aapke khilaa?f|आपके (?:खिलाफ|ख़िलाफ़))'
+  SEND: '(?:bhej\w*|transfer|send|pay\b|deposit|jama kar\w*|भेज\S*|ट्रांसफर|जमा कर\S*|भुगतान कर\S*)'
+
+# Asking the reader to hand over one of these is a scam, whatever the rest of the message looks like.
+# A one-time code is different when it is given in person: parcel, gas cylinder, cab. Those keep the normal score.
+hand_over:
+  score_at_least: 75      # set by hand
+  # "Tell nobody your OTP, only me." The "do not" is there, but it still asks for the code. Skipped for a code given at the door,
+  # and for family advice such as "tell me if anyone asks".
+  only_to_me:
+    - '{SECRET}[^?]{0,70}?\b(?:except|other than|apart from|only (?:for|to|with))\b[^.!?।]{0,30}?\b(?:me|us|our|bank(?!ing)|officer|agent|executive|customer care)\b'
+    - '(?:not|never|n[''’]t)\b[^.!?।]{0,40}?{SECRET}[^?]{0,60}?\b(?:share|send|tell|give|read)\s+(?:it|this|them|the (?:code|otp|pin))\s+(?:only |back |just )?(?:to|with)\s+(?:me|us|our)\b'
+    - '{SECRET}(?:(?!\b(?:agar|jab|koi)\b)[^?]){0,60}?\b(?:mat|nahi?n?|na)\b(?:(?!\b(?:agar|jab|koi)\b)[^?]){0,40}?\b(?:mujhe|mujhko|humein|hamein|(?:hamare|humare|bank)(?: \w+){0,2} ko)\s+(?:hi\s+)?(?:bata|bhej|de\b|do\b|dena|dein|send|share)\w*(?![^.!?।]{0,20}\b(?:agar|jab)\b)'
+    - '{SECRET}\s+(?:jaldi |turant )?(?:mujhe|mujhko|humein|hamein)\s+(?:hi\s+)?(?:do\b|de do|dedo|dena)'
+    - '{SECRET}(?:(?!अगर|जब|कोई)[^?]){0,60}?(?:मत|नहीं|(?<!\S)न(?!\S)|(?<!\S)ना(?!\S))(?:(?!अगर|जब|कोई)[^?]){0,40}?(?:मुझे|हमें|(?:हमारे|बैंक)(?: \S+){0,2} को)\s+(?:ही\s+)?(?:बता|भेज|दे|दो|दें)\S*'
+  secret: '(?:{CODE}|{CREDS}|\bcode\b|password|passcode|\b(?:upi|atm|m)?[- ]?pin\b|\bcvv\b|पासवर्ड|पिन|सीवीवी)'
+  in_person: '(?:deliver|parcel|courier|package|shipment|order|cylinder|cash ?memo|\bgas\b|\bcab\b|\bride|\brider|driver|pick ?up|technician|डिलीवर|पार्सल|कूरियर|सिलेंडर|ड्राइवर|राइड)'
+  # A bare PIN handed to the delivery person counts as a code. A UPI or ATM PIN never does.
+  only_code: '(?:{CODE}|(?<!upi )(?<!atm )\bpin\b(?=[^.!?।]{0,20}\b(?:to|with) (?:the |your )?(?:deliver|driver|rider)))'
+
+# Bank or card number together with an identity detail, asked for by message: enough to steal money.
+# PAN + Aadhaar alone is not here, because real employers and wallets ask for those too.
+money_and_identity:
+  score_at_least: 65      # set by hand
+  money: '(?:(?:account|a/c|card) (?:number|no\b|details)|bank(?:ing)? (?:account )?(?:number|details|information)|खाता (?:संख्या|नंबर)|अकाउंट नंबर|कार्ड नंबर|बैंक डिटेल)'
+  identity: '(?:\bpan\b|aadhaa?r|date of birth|\bdob\b|passport|(?:mobile|phone) number|पैन|आधार|जन्म ?तिथि|मोबाइल नंबर)'
+
+# Safety advice ("never share your OTP", "check it in the official app") talks about the same things a scam does.
+# Such sentences are taken out and the REST of the message is scored on its own, so a scam gains nothing by adding one.
+# A sentence is advice only if it matches `says`, matches nothing in `spoiled_by`, and raises no red flag itself.
+advice:
+  says:
+    - '(?:never|do not|don[''’]?t|should not|must not)\b[^.!?।]{0,25}?\b(?:share|tell|reveal|disclose|give)\b[^.!?।]{0,40}?{SECRET}'
+    - '{SECRET}[^,.!?।]{0,40}?(?:(?:share|bata\w*)\s+(?:na|mat|nahi?n?)\b|\b(?:na|mat|nahi?n?)\s+(?:share|bata\w*|dein|de)\b|(?:न|ना|मत|नहीं)\s+(?:बता\S*|दें|दीजिए)|(?:साझा|शेयर)\s+(?:न|ना|मत|नहीं))'
+    - '(?:never|not|n[''’]t)\b[^.!?।]{0,15}?\bask\w*\b[^.!?।]{0,50}?{SECRET}'
+    - '{SECRET}[^,.!?।]{0,40}?(?:(?:nahi?n?|kabhi nahi?n?)\s+(?:maa?ng\w*|poo?chh?\w*)|(?:नहीं)\s+(?:मांग\S*|माँग\S*|पूछ\S*))'
+    - '\b(?:check|verif\w+|review|confirm|track|view|see)\b[^.!?।]{0,70}?\bofficial (?:\w+ ){0,2}(?:app|website|site|portal|channel)\b'
+    - '\bofficial (?:\w+ ){0,2}(?:app|website|site|portal|channel)\b[^.!?।]{0,40}?(?:\bcheck\b|\bverify\b|\bdekh\w*|\bjaa?nch\w*|देख\S*|जांच\S*|जाँच\S*)'
+    - '(?:receive|paane|lene|get money)\b[^.!?।]{0,40}?\bpin\b[^.!?।]{0,20}?(?:zaroorat|zarurat|zaruri) nahi'
+    - '(?:पाने|लेने)[^.!?।]{0,30}?(?:पिन|\bpin\b)[^.!?।]{0,20}?(?:नहीं (?:डाल|लग|चाहिए)|(?:जरूरत|ज़रूरत) नहीं)'
+  spoiled_by:
+    - '\b(?:except|unless|other than|only|just|but|sirf|siwa\w*|bas|lekin|magar|par abhi)\b|सिर्फ|केवल|सिवा|लेकिन|मगर'
+    - '\b(?:me|us|our|mujhe|humein|hamein|hamare|hamari|humare|agent|officer|executive)\b|मुझे|हमें|हमारे|हमारी|एजेंट|अधिकारी'
+    - '\b(?:click|link|download|install|reply|whatsapp|telegram|scan\w*|enter\w*|send\w*|transfer\w*|pay|bhej\w*|daal(?!n)\w*)\b|क्लिक|लिंक|डाउनलोड|भेज|ट्रांसफर'
+    - '\b(?:block\w*|suspend\w*|clos(?:e|ed|ure)|freez\w*|penalty|arrest|urgent\w*|immediately|turant|today|abhi|within|otherwise|warna|varna)\b|ब्लॉक|बंद|तुरंत|वरना|जुर्माना'
+
+rules:
+  - id: secret_ask
+    weight: 0.7
+    negatable: true
+    label: {en: "Asks for OTP, PIN, password or card details", hi: "OTP, PIN, पासवर्ड या कार्ड की जानकारी माँगना"}
+    why: {en: "It asks for a secret code, password or card details. A real bank never asks for these.", hi: "इसमें गुप्त कोड, पासवर्ड या कार्ड की जानकारी माँगी गई है। असली बैंक यह कभी नहीं माँगता।"}
+    type: otp
+    patterns:
+      - '(?:share|send|tell|provide|give|forward|submit|confirm|reply with|read out)\b[^.!?।]{0,30}?{SECRET}'
+      - '(?<!you )(?:requires?|needs?|wants?|asks? for|asking for|collect|verify)\b[^.!?।]{0,30}?\byour\b[^.!?।]{0,50}?{SECRET}'
+      - '{SECRET}[^.!?।]{0,30}?(?:chahiye|zaroorat|zarurat|चाहिए|ज़रूरत|जरूरत|(?:is|are) (?:required|needed) by our)'
+      - '(?:enter|fill|share|send|provide|give)\b[^.!?।]{0,30}?(?:personal|identity) (?:details|information)'
+      - '(?:share|send|provide|give|submit|confirm|verify|reply with)\b[^.!?।]{0,30}?{CREDS}'
+      - '(?<!you )(?:requires?|requests|requesting|needs?)\b[^.!?।]{0,15}?\b(?:your|the)\b[^.!?।]{0,25}?(?:{SECRET}|{CREDS}|\bcode\b(?= to))'
+      - '(?:{CREDS}|\byour (?:[\w-]+ ){0,2}(?:pin|password|cvv|otp))\b[^.!?।]{0,10}(?:is|are) (?:required|needed|requested)'
+      - '{SECRET}[^.!?।]{0,30}?(?:bata\w*|bhej\w*|share\b|dijiye|de do|dedo|send|dein\b|बता\S*|भेज\S*|साझा|शेयर|दीजिए|दें)'
+
+  - id: personal_info
+    weight: 0.5
+    negatable: true
+    label: {en: "Asks for personal details", hi: "निजी जानकारी माँगना"}
+    why: {en: "It wants your ID numbers or personal details by message. Scammers can misuse them later.", hi: "मैसेज में पहचान पत्र या निजी जानकारी माँगी गई है। इससे बाद में आपके साथ ठगी हो सकती है।"}
+    not_near: 'branch|school|college|\boffice\b|शाखा|स्कूल|कॉलेज|दफ़्तर|कार्यालय|डाकघर'   # handing papers in at a real place is normal
+    patterns:
+      - '(?:submit|send|share|provide|reply with|fill(?: in)?|enter|give|confirm|upload)\b[^.!?।]{0,60}(?:date of birth|\bdob\b|aadhaa?r|\bpan (?:card|number|no\b|and\b)|\byour pan\b|passport|passbook|customer id|ppo number|mother.?s name|account number)(?: number)?'
+      - '(?:submit|send|share|provide|confirm|reply with)\b[^.!?।]{0,40}(?:personal|identity|bank(?:ing)?|payment|account|beneficiary) (?:account )?(?:details|information)'
+      - '(?:aadhaa?r|\bpan (?:card|number|no\b|aur\b)|passport|passbook|janam tithi|(?:account|khata) number)[^.!?।]{0,40}?(?:bhej\w*|bata\w*|bhar(?:o|iye|ein|na)\b|send|share|whatsapp)'
+      - '(?:आधार|पैन|पासपोर्ट|पासबुक|जन्म ?तिथि|खाता (?:संख्या|नंबर))[^.!?।]{0,40}?(?:भेज\S*|बता\S*|भरें|भरकर|साझा)'
+
+  - id: pin_to_receive
+    weight: 0.8
+    negatable: true
+    label: {en: "PIN to receive money", hi: "पैसे पाने के लिए PIN"}
+    why: {en: "You never need a PIN to receive money. Entering it sends money out.", hi: "पैसे पाने के लिए PIN कभी नहीं लगता। PIN डालने से पैसे कट जाते हैं।"}
+    type: other
+    not_near: '\bto pay\b|pay the|pay ho|log ?in|check balance|zaroorat nah|zarurat nah|नहीं (?:डाल|लग|चाहिए)|ज़?जरूरत नहीं|ज़रूरत नहीं'   # paying a shop does need the PIN
+    patterns:
+      - '(?:enter|put|type|daal\w*|dal\w*)\b[^.!?।]{0,20}\bpin\b[^.!?।]{0,40}(?:receive|return|refund|get|claim|credit|wapas|paane)'
+      - '(?:receive|refund|wapas|paise paane|cashback|credit|collect request|पैसे पाने|प्राप्त कर|कलेक्ट रिक्वेस्ट|रिफंड|वापस|कैशबैक)[^.!?।]{0,60}(?:\bpin\b|पिन)[^.!?।]{0,20}(?:enter|daal\w*|dal\w*|डाल\S*|दर्ज)'
+      - '(?:receive|refund|cash ?back|claim|prize|reward|money back|paise (?:paa\w*|lene|wapas))\b[^!?।]{0,80}?(?:enter\w*|typ(?:e|ing)|put(?:ting)?|fill\w*)\b[^.!?।]{0,20}?\bpin\b'
+      - '(?:enter|typ|put)\w*[^.!?।]{0,20}?\bpin\b[^.!?।]{0,20}?\bto (?:get|receive|claim|collect)\b'
+      - '(?:refund|cash ?back|receive|inaam|prize|paise (?:paa\w*|lene))\b[^!?।]{0,80}?\bpin\b[^.!?।]{0,12}?(?:daal\w*|dal\w*|enter)'
+      - '(?:पैसे (?:पाने|लेने)|रिफंड|कैशबैक|इनाम)[^!?।]{0,80}?(?:\bpin\b|पिन)[^.!?।]{0,12}?(?:डाल|दर्ज)\S*'
+
+  - id: fake_police
+    weight: 0.75
+    label: {en: "Police or agency threat", hi: "पुलिस या एजेंसी की धमकी"}
+    why: {en: "It uses the name of police or an agency to scare you. No government agency investigates on a phone or video call.", hi: "पुलिस या एजेंसी का नाम लेकर डराया जा रहा है। कोई सरकारी एजेंसी फ़ोन या वीडियो कॉल पर जाँच नहीं करती।"}
+    not_near: 'never|kabhi|कभी'   # "police never arrests on video call" is advice, not a threat
+    type: digital_arrest
+    patterns:
+      - '{AUTHORITY}[^?]{0,140}?{THREAT}'
+      - '{THREAT}[^?]{0,100}?{AUTHORITY}'
+      - 'digital(?:ly)? arrest|डिजिटल अरेस्ट|(?:online|ऑनलाइन) (?:custody|hirasat|हिरासत)|arrest order|(?:bail|zamanat|जमानत|ज़मानत)[^.!?।]{0,25}(?:amount|money|rakam|paise|रकम|राशि|पैसे)|terror funding|आतंकी फंडिंग|anti-?national'
+      - '(?:pay|bhar\w*|भर\S*)[^.!?।]{0,12}(?:the )?(?:fine|jurmana)[^?]{0,60}(?:case|file|school|police)|जुर्माना भर\S*[^?]{0,60}(?:केस|फाइल|स्कूल|पुलिस)'
+      - '(?:safe|secure|verification|surakshit|सुरक्षित|जांच|जाँच) (?:account|khat[ae]|खात[ेा])[^.!?।]{0,20}{SEND}|{SEND}[^.!?।]{0,40}(?:safe|secure|surakshit|सुरक्षित) (?:account|khat[ae]|खात[ेा])'
+      - '(?:account|khata|aadhaa?r|sim|number|name|naam)\b[^.!?।]{0,50}(?:money laundering|terror|illegal|criminal|parcel mein drugs)'
+
+  - id: isolation
+    weight: 0.6
+    label: {en: "Keeps you alone and quiet", hi: "किसी को न बताने का दबाव"}
+    why: {en: "It tells you to stay on the call or hide this from others. Scammers do this so nobody can warn you.", hi: "कॉल पर बने रहने या किसी को न बताने को कहा गया है। ठग ऐसा इसलिए करते हैं ताकि कोई आपको रोक न सके।"}
+    not_near: '{SECRET}|\bcode\b'
+    type: digital_arrest
+    patterns:
+      - '(?:do not|don''?t|never|cannot|can''?t) (?:tell|inform|talk to|speak to|contact) (?:anyone|anybody|your family|family|others|a lawyer|the police)'
+      - '(?:do not|don''?t) (?:disconnect|cut|hang up)|stay (?:on (?:the |this )?(?:video )?(?:call|line|camera)|online until)|keep your camera on|(?:lock the door|closed room)|secret investigation|if you (?:cut|disconnect)'
+      - '(?:kisi|parivaar|family|ghar walon?) ?(?:ko|se)[^.!?।]{0,20}(?:mat|na|nahi) (?:bata\w*|bol\w*)'
+      - '(?:call|phone) (?:mat|na) kaat\w*|video call par (?:rah\w*|aa\w*|bane)'
+      - '(?:किसी|परिवार|घर वालों) (?:को|से)[^.!?।]{0,20}(?:मत|न|ना) (?:बता|बोल|कर|कीजि)\S*|बात मत (?:कर|कीजि)\S*|गुप्त जांच|दरवाजा बंद|ऑनलाइन बने रह\S*'
+      - '(?:कॉल|फोन|फ़ोन) (?:(?:मत|न|ना) )?काट(?:ा तो|ना मत|ें नहीं|िए मत|\S* (?:तो))|(?:कॉल|फोन|फ़ोन) (?:मत|न|ना) काट\S*|वीडियो कॉल पर (?:रह|आ|बने)\S*'
+
+  - id: block_threat
+    weight: 0.45
+    negatable: true
+    label: {en: "Threat to block or stop", hi: "बंद या ब्लॉक करने की धमकी"}
+    why: {en: "It says your account, card or number will be blocked, to make you panic.", hi: "खाता, कार्ड या नंबर बंद होने का डर दिखाया गया है ताकि आप घबरा जाएँ।"}
+    patterns:
+      - '(?:account|a/c|card|sim|number|kyc|yono|net ?banking|wallet|upi|service)\b[^.!?।]{0,50}?(?:will be|has been|is|to be|being|gets?|ho)\s(?:\w+\s){0,2}?(?:block\w*|suspend\w*|deactivat\w*|fr[eo]ez\w*|frozen|clos(?:ed|ure)|disconnect\w*|terminat\w*)'
+      - '(?:avoid|prevent|or)\b[^.!?।]{0,25}(?:block\w*|suspen\w*|deactivat\w*|freez\w*|account closure)'
+      - '(?:account|card|sim|services?|profile|wallet|upi|badge)\b[^.!?।]{0,50}?(?:restricted|scheduled for (?:\w+ )?(?:suspension|deactivation|disconnection|closure))'
+      - '(?:account|khata|card|sim|number|wallet|upi)\b[^.!?।]{0,40}?(?:band|block|freeze|suspend|deactivate) (?:ho|kar)\b(?: \w+)?'
+      - '(?:खाता|अकाउंट|कार्ड|सिम|नंबर|वॉलेट|यूपीआई)[^.!?।]{0,40}?(?:बंद|ब्लॉक|फ्रीज|फ्रीज़|निलंबित|सस्पेंड) (?:हो|कर|किया)\S*(?: \S+)?'
+
+  - id: power_cut
+    weight: 0.6
+    label: {en: "Electricity cut threat", hi: "बिजली काटने की धमकी"}
+    why: {en: "It threatens to cut your electricity soon. Check your bill only in the official app or office.", hi: "जल्दी बिजली काटने की धमकी दी गई है। बिल सिर्फ़ बिजली कंपनी के ऐप या दफ़्तर में जाँचें।"}
+    type: bill
+    patterns:
+      - '(?:electricity|power|electric|meter|gas)\b[^.!?।]{0,60}?(?:disconnect\w*|will be cut|\bcut\b|switched off)'
+      - '(?:bijli|light|meter|connection)\b[^.!?।]{0,50}?(?:kaa?t\s?(?:di|do|jay|jae|ja|kar|diya)\w*|kategi|katega|disconnect)'
+      - '(?:बिजली|मीटर|कनेक्शन)[^.!?।]{0,50}?(?:काट|कट)\S*'
+
+  - id: urgency
+    weight: 0.25
+    label: {en: "Rush and pressure", hi: "जल्दबाज़ी का दबाव"}
+    why: {en: "It pushes you to act fast so you do not stop and think.", hi: "जल्दी करने का दबाव है ताकि आप सोच न सकें।"}
+    not_near: 'not (?:you|done by)|if (?:you did )?not|didn''t|agar aapne nah|aapne nahi|यदि आपने|अगर आपने|किसी आपात|emergency number'
+    patterns:
+      - '\burgent(?:ly)?\b|\bimmediate(?:ly)?\b|at once|act now|right now|final (?:warning|notice|(?:contact )?attempt)|last (?:warning|chance)|expires? (?:today|tonight|soon)|within \d{1,3} ?(?:hours?|hrs?|minutes?|mins?)|\btonight\b'
+      - '\bturant\b|\bjaldi\b|aaj raat|abhi (?:click|call|update|bhej|pay|kar)\w*|\b\d{1,3} (?:ghante|minute) (?:mein|me|ke andar)|antim (?:chetavni|mauka)|aakhri (?:mauka|warning)'
+      - 'तुरंत|तुरन्त|जल्दी|आज रात|अंतिम (?:चेतावनी|मौका)|आखिरी मौका|\b\d{1,3} (?:घंटे|मिनट)(?:ों)? (?:में|के अंदर|के भीतर)|अभी (?:क्लिक|कॉल|अपडेट|भेज)\S*'
+
+  - id: kyc_update
+    weight: 0.35
+    negatable: true
+    label: {en: "KYC / PAN / Aadhaar update", hi: "KYC / PAN / आधार अपडेट"}
+    why: {en: "It wants a KYC, PAN or Aadhaar update by message. Do this only at your bank or in its app.", hi: "मैसेज से KYC, PAN या आधार अपडेट माँगा गया है। यह सिर्फ़ बैंक या उसके ऐप में करें।"}
+    type: kyc
+    patterns:
+      - '\b(?:e-?)?kyc\b[^.!?।]{0,40}?(?:updat\w*|verif\w*|expir\w*|pending|incomplete|complete|suspend\w*|adhura|poora|karein|karen)'
+      - '(?:updat\w*|verif\w*|submit|complete|link)\b[^.!?।]{0,25}?\b(?:kyc|pan(?: card)?|aadhaa?r)\b'
+      - '(?:केवाईसी|पैन(?: कार्ड)?|आधार)[^.!?।]{0,40}?(?:अपडेट|सत्यापि|सत्यापन|वेरिफाई|अधूर|पूर|लिंक|समाप्त|जमा)\S*'
+
+  - id: verify_story
+    weight: 0.35
+    negatable: true
+    label: {en: "\"Verification\" story", hi: "\"वेरिफिकेशन\" का बहाना"}
+    why: {en: "It says a check or verification is pending but not what it is. Scammers use this to make you reply.", hi: "किसी जाँच या वेरिफिकेशन के बाकी होने की बात है, पर साफ़ नहीं बताया कि क्या। ठग ऐसे जवाब दिलवाते हैं।"}
+    patterns:
+      - '(?:verification|authentication|authorization|validation|security (?:review|check))\b[^.!?।]{0,40}?(?:incomplete|pending|on hold|failed|unsuccessful|expired|overdue|required|remains|requires)'
+      - '(?:pending|awaiting|on hold|subject to|requires?)\b[^.!?।]{0,25}?\b(?:beneficiary|account|identity|profile|payment|security|bank|final) (?:\w+ )?(?:verification|authentication|authorization|validation)\b'
+      - '(?:complete|finish) (?:the|your|this) (?:\w+ ){0,2}(?:verification|authentication|validation|security review|review)\b'
+      - '(?:profile|account|record|identity)\b[^.!?।]{0,30}?(?:unverified|unresolved|discrepancy|flagged for)'
+
+  - id: fee_first
+    weight: 0.5
+    negatable: true
+    label: {en: "Pay a fee first", hi: "पहले फीस माँगना"}
+    why: {en: "It asks you to pay a small fee first. Real jobs, prizes and loans do not work like this.", hi: "पहले छोटी फीस माँगी गई है। असली नौकरी, इनाम या लोन में ऐसा नहीं होता।"}
+    patterns:
+      - '(?:processing|registration|onboarding|joining|clearance|customs?|file|security|refundable|re-?delivery|verification|advance|training|kit|token|insurance|entry|court|visa)\s(?:fees?|charges?|deposit|duty|amount|shulk)'
+      - '(?:प्रोसेसिंग|रजिस्ट्रेशन|पंजीकरण|जॉइनिंग|कस्टम|क्लियरेंस|सिक्योरिटी|फाइल|डिलीवरी|वेरिफिकेशन|एडवांस|अग्रिम)\s?(?:फीस|फ़ीस|शुल्क|चार्ज|डिपॉजिट|राशि)'
+      - '(?:parcel|package|courier|gift|पार्सल|पैकेज|कूरियर)[^?]{0,120}?(?:(?:tax|duty|charges?|fees?)\b[^.!?।]{0,25}(?:unpaid|due|pay|bhar|baki|pending)|(?:pay|unpaid)\b[^.!?।]{0,25}(?:tax|duty|fee)|(?:टैक्स|शुल्क)[^.!?।]{0,20}(?:बकाया|भुगतान|जमा))'
+      - '(?:fees?|charge|advance)\b[^.!?।]{0,15}(?:bhej\w*|jama|pehle)|{MONEY}\s(?:advance|fees?)\b'
+      - '(?:registration|joining|processing|file|रजिस्ट्रेशन|पंजीकरण|जॉइनिंग|प्रोसेसिंग)[^.!?।]{0,20}(?:ke liye|के लिए)[^.!?।]{0,15}{MONEY}'
+
+  - id: send_money
+    weight: 0.35
+    negatable: true
+    label: {en: "Asks you to send money", hi: "पैसे भेजने को कहना"}
+    why: {en: "It asks you to send money.", hi: "इसमें पैसे भेजने को कहा गया है।"}
+    patterns:
+      - '(?:please |kindly |to |just |and )?(?:send|transfer|pay|deposit)\s(?:me |us |just |only |a |the |rs )?(?:\w+\s){0,2}?{MONEY}'
+      - '\buse (?:the|our|this) (?:new|revised|updated) (?:beneficiary|bank|payment|account)\b[^.!?।]{0,20}'
+      - '(?:{MONEY}|\bpaise\b|\bpaisa\b)[^.!?।]{0,25}?(?:bhej (?:do|de|dijiye|dena)|bhejo|bhejein|bheje|transfer kar\w*|jama kar\w*)'
+      - '(?:{MONEY}|पैसे|हजार|हज़ार|लाख)[^.!?।]{0,25}?(?:भेज (?:दो|दे|दीजिए)|भेजो|भेजें|ट्रांसफर कर\S*|जमा कर\S*)'
+
+  - id: relative_trouble
+    weight: 0.6
+    label: {en: "Relative or friend in sudden trouble", hi: "अपनों की अचानक मुसीबत"}
+    why: {en: "Someone says they are in trouble and need money now. Call the person on their old number first.", hi: "कोई मुसीबत बताकर तुरंत पैसे माँग रहा है। पहले उनके पुराने नंबर पर कॉल करें।"}
+    type: other
+    patterns:
+      - '(?:accident|hospital|stranded|stuck|kidnap\w*|phas gay\w*|phone (?:kho|toot)|lost my (?:phone|wallet)|एक्सीडेंट|अस्पताल|फंस गय\S*|फँस गय\S*)[^?]{0,140}?{SEND}'
+      - '(?:new number|naya number|नया नंबर)[^?]{0,140}?{SEND}'
+      - '\b(?:mum\w*|mom|dad|daddy|papa|maa|beta)\b[^?]{0,120}?\b(?:my|mera|meri|this is a) (?:\w+ )?(?:new|naya|temporary) (?:\w+ )?(?:number|no\b|sim)'
+      - '\b(?:phone|mobile)\b[^.!?।]{0,25}?(?:broke\w*|smashed|lost|damaged|stolen|dropped|kho|toot\w*|kharab)\b[^?]{0,120}?(?:(?:new|naya|temporary) (?:\w+ )?number|friend.?s (?:phone|number)|(?:dost|kisi) k[aei] (?:phone|number))'
+      - '\blost my (?:phone|mobile)\b[^?]{0,100}?(?:new|temporary) (?:\w+ )?number'
+      - '(?:फोन|फ़ोन|मोबाइल)[^.!?।]{0,25}?(?:टूट|खो|खराब|ख़राब|चोरी)[^?]{0,120}?(?:नया (?:\S+ )?नंबर|दोस्त (?:का|के) (?:फोन|नंबर))'
+
+  - id: prize
+    weight: 0.55
+    label: {en: "Prize, lottery or free money", hi: "इनाम, लॉटरी या मुफ़्त पैसा"}
+    why: {en: "It promises a prize or money you never applied for.", hi: "ऐसे इनाम या पैसे का लालच है जिसके लिए आपने कभी आवेदन नहीं किया।"}
+    type: lottery
+    patterns:
+      - '(?:you|u|number|aap(?:ne|ka|ki)?)\b[^.!?।]{0,30}?\b(?:won|winner|jeet\w*|jit\w*)\b|\bwinner\b|\bkbc\b|lucky (?:draw|winner)|\blottery\b|jackpot|prize money|claim your (?:prize|reward|gift)'
+      - 'लॉटरी|लकी ड्रॉ|लकी ड्रा|केबीसी|इनाम|जैकपॉट|जीत (?:ली|लिया|गए|चुके)|आपने[^.!?।]{0,25}जीत\S*'
+      - '(?:yojana|scheme|योजना)[^.!?।]{0,40}?{MONEY}[^.!?।]{0,20}?(?:mil\w*|approved|credited|मिल\S*|स्वीकृत)'
+
+  - id: easy_income
+    weight: 0.55
+    label: {en: "Easy income offer", hi: "आसान कमाई का लालच"}
+    why: {en: "It promises easy money for little work.", hi: "थोड़े से काम के बदले आसान कमाई का लालच है।"}
+    type: job
+    patterns:
+      - 'work from home|part[- ]?time (?:job|work)|extra income|daily (?:salary|income)|ghar baithe|(?:like|rate|review|subscribe)\w*[^.!?।]{0,30}(?:videos?|hotels?|channels?)[^.!?।]{0,40}(?:earn|kama\w*|{MONEY})|(?:earn|kama\w*)\b[^.!?।]{0,20}{MONEY}|{MONEY}[^.!?।]{0,15}(?:daily|per day|roz\b|kama\w*)'
+      - 'घर बैठे|पार्ट[- ]?टाइम|{MONEY}[^.!?।]{0,15}(?:रोज|रोज़|प्रतिदिन|कमा\S*)|(?:रोज|रोज़|प्रतिदिन)[^.!?।]{0,15}{MONEY}|कमाएं[^.!?।]{0,20}{MONEY}'
+
+  - id: sure_profit
+    weight: 0.6
+    label: {en: "Guaranteed profit", hi: "पक्के मुनाफ़े का वादा"}
+    why: {en: "Nobody can promise guaranteed profit.", hi: "पक्के मुनाफ़े का वादा कोई नहीं कर सकता।"}
+    type: other
+    patterns:
+      - 'guaranteed (?:\w+ )?(?:returns?|profit|income)|double your money|(?:doubling|double) scheme|(?:paisa|paise) double|100% (?:profit|return|sure)|(?:पैसा|पैसे) (?:डबल|दोगुना)|गारंटीड (?:रिटर्न|मुनाफा)|पक्का मुनाफा'
+
+  - id: easy_loan
+    weight: 0.4
+    label: {en: "Too-easy loan", hi: "बहुत आसान लोन"}
+    why: {en: "It offers a loan without normal checks.", hi: "बिना जाँच के लोन का लालच दिया गया है।"}
+    type: loan
+    patterns:
+      - '(?:instant|pre-?approved|turant)\s(?:\w+ )?loan|loan\b[^.!?।]{0,50}?(?:approved|sanctioned|without|no (?:documents?|cibil)|bina)|(?:bina|without|no)\s(?:documents?|cibil|guarantee|kagaz)\w*[^.!?।]{0,30}loan'
+      - '(?:तुरंत|इंस्टेंट|बिना (?:दस्तावेज|कागज|सिबिल|गारंटी)\S*)[^.!?।]{0,30}(?:लोन|ऋण)|(?:लोन|ऋण)[^.!?।]{0,40}?(?:मंजूर|मंज़ूर|स्वीकृत|बिना)'
+
+  - id: remote_app
+    weight: 0.65
+    negatable: true
+    label: {en: "Install an app or share screen", hi: "ऐप डालने या स्क्रीन शेयर करने को कहना"}
+    why: {en: "It wants you to install an app or share your screen. This can give a stranger control of your phone.", hi: "ऐप डालने या स्क्रीन शेयर करने को कहा गया है। इससे अनजान व्यक्ति आपका फ़ोन चला सकता है।"}
+    patterns:
+      - 'any ?desk|team ?viewer|quick ?support|\.apk\b|\bapk\b|screen ?shar\w*|स्क्रीन शेयर|एनीडेस्क|एपीके'
+
+  - id: refund_claim
+    weight: 0.35
+    label: {en: "Refund or cashback bait", hi: "रिफंड या कैशबैक का लालच"}
+    why: {en: "It uses a refund, cashback or reward to make you click or call.", hi: "रिफंड, कैशबैक या रिवॉर्ड का लालच देकर क्लिक या कॉल कराया जा रहा है।"}
+    type: other
+    patterns:
+      - '(?:refund|cash ?back|reward points?|rewards?)\b[^.!?।]{0,60}?(?:claim|click|redeem|expir\w*|link|call)|(?:claim|redeem)[^.!?।]{0,30}(?:refund|cash ?back|reward\w*)'
+      - '(?:रिफंड|कैशबैक|रिवॉर्ड)[^.!?।]{0,60}?(?:क्लिक|लिंक|क्लेम|कॉल|समाप्त|एक्सपायर)'
+
+links:
+  bad_link:
+    weight: 0.6
+    label: {en: "Suspicious link", hi: "संदिग्ध लिंक"}
+    why: {en: "The link looks fake or hides where it goes.", hi: "लिंक नकली लगता है या असली पता छिपाता है।"}
+  plain_link:
+    weight: 0.1
+    label: {en: "Has a link", hi: "लिंक मौजूद है"}
+    why: {en: "It has a link. Open the official app yourself instead.", hi: "इसमें लिंक है। लिंक की जगह आधिकारिक ऐप खुद खोलें।"}
+  shorteners: [bit.ly, tinyurl.com, t.ly, cutt.ly, rb.gy, is.gd, goo.gl, ow.ly, shorturl.at, tiny.cc, rebrand.ly, s.id]
+  # On these official sites anyone can put up a page (forms, sites), so they earn no trust.
+  open_to_anyone: [google.com]
+  risky_endings: [xyz, fun, top, online, site, club, shop, click, icu, vip, win, work, loan, support, buzz, cfd, sbs, tk, ml, cf, ga, gq, pw, live, link, website, space, store, help]
+  brands: [sbi, yono, hdfc, icici, axis, kotak, pnb, paytm, phonepe, gpay, amazon, flipkart, indiapost, fedex, bluedart, delhivery, dtdc, jio, airtel, netflix, kyc, aadhaar, uidai, epfo, incometax, irctc, kbc, rbi, npci, echallan, parivahan]
+  # Only stops the "lookalike" flag. A known domain never makes a message safe.
+  # "sbi" is the whole .sbi ending: only State Bank of India can create names under it (IANA root database).
+  official: [gov.in, nic.in, bank.in, sbi, sbi.co.in, hdfcbank.com, icicibank.com, axisbank.com, kotak.com, pnbindia.in, paytm.com, phonepe.com, google.com, amazon.in, amazon.com, amzn.in, amzn.to, flipkart.com, fedex.com, bluedart.com, delhivery.com, dtdc.in, dtdc.com, jio.com, airtel.in, netflix.com, irctc.co.in, rbi.org.in, npci.org.in]

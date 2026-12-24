@@ -1,0 +1,208 @@
+{
+ "marks": {
+  "min_gain": 2.0,
+  "max_loss_one_source": 5.0,
+  "max_seconds": 0.2,
+  "max_ram_gb": 1.5,
+  "max_start_seconds": 15
+ },
+ "unseen_source_error": {
+  "A": {
+   "ridham": 17.17,
+   "anmol": 9.12,
+   "mendeley": 25.87,
+   "imc_real_india": 15.89
+  },
+  "B": {
+   "ridham": 17.93,
+   "anmol": 6.47,
+   "mendeley": 22.02,
+   "imc_real_india": 22.86
+  },
+  "C": {
+   "ridham": 16.03,
+   "anmol": 3.36,
+   "mendeley": 25.75,
+   "imc_real_india": 18.76
+  }
+ },
+ "live_v2": {
+  "old_test": {
+   "scam_called_safe": 5,
+   "safe_called_scam": 2,
+   "scam_called_scam": 133,
+   "safe_called_safe": 615
+  },
+  "real_test": {
+   "scam_called_safe": 12,
+   "safe_called_scam": 24,
+   "scam_called_scam": 120,
+   "safe_called_safe": 78
+  }
+ },
+ "learning_rate": 2e-05,
+ "app": {
+  "A": {
+   "settings": [
+    0.6,
+    20,
+    55
+   ],
+   "val_cost": 0.2101,
+   "scam_called_safe": 5,
+   "safe_called_scam": 2,
+   "scam_called_scam": 127,
+   "safe_called_safe": 604,
+   "real_test": {
+    "scam_called_safe": 4,
+    "safe_called_scam": 6,
+    "scam_called_scam": 128,
+    "safe_called_safe": 97
+   },
+   "mark4_real": true
+  },
+  "B seed 0": {
+   "settings": [
+    0.7,
+    20,
+    60
+   ],
+   "val_cost": 0.2139,
+   "scam_called_safe": 2,
+   "safe_called_scam": 3,
+   "scam_called_scam": 132,
+   "safe_called_safe": 614,
+   "real_test": {
+    "scam_called_safe": 9,
+    "safe_called_scam": 12,
+    "scam_called_scam": 133,
+    "safe_called_safe": 102
+   },
+   "mark4_real": true
+  },
+  "C seed 0": {
+   "settings": [
+    0.6,
+    20,
+    45
+   ],
+   "val_cost": 0.1778,
+   "scam_called_safe": 4,
+   "safe_called_scam": 4,
+   "scam_called_scam": 139,
+   "safe_called_safe": 609,
+   "real_test": {
+    "scam_called_safe": 4,
+    "safe_called_scam": 7,
+    "scam_called_scam": 137,
+    "safe_called_safe": 96
+   },
+   "mark4_real": true
+  },
+  "B seed 1": {
+   "settings": [
+    0.7,
+    15,
+    60
+   ],
+   "val_cost": 0.214,
+   "scam_called_safe": 5,
+   "safe_called_scam": 3,
+   "scam_called_scam": 132,
+   "safe_called_safe": 612,
+   "real_test": {
+    "scam_called_safe": 10,
+    "safe_called_scam": 13,
+    "scam_called_scam": 126,
+    "safe_called_safe": 103
+   },
+   "mark4_real": true
+  },
+  "C seed 1": {
+   "settings": [
+    0.6,
+    20,
+    45
+   ],
+   "val_cost": 0.1758,
+   "scam_called_safe": 5,
+   "safe_called_scam": 3,
+   "scam_called_scam": 137,
+   "safe_called_safe": 609,
+   "real_test": {
+    "scam_called_safe": 4,
+    "safe_called_scam": 6,
+    "scam_called_scam": 134,
+    "safe_called_safe": 98
+   },
+   "mark4_real": true
+  },
+  "B seed 2": {
+   "settings": [
+    0.7,
+    15,
+    70
+   ],
+   "val_cost": 0.2303,
+   "scam_called_safe": 4,
+   "safe_called_scam": 1,
+   "scam_called_scam": 105,
+   "safe_called_safe": 605,
+   "real_test": {
+    "scam_called_safe": 12,
+    "safe_called_scam": 1,
+    "scam_called_scam": 82,
+    "safe_called_safe": 87
+   },
+   "mark4_real": false
+  },
+  "C seed 2": {
+   "settings": [
+    0.6,
+    20,
+    50
+   ],
+   "val_cost": 0.1854,
+   "scam_called_safe": 4,
+   "safe_called_scam": 2,
+   "scam_called_scam": 131,
+   "safe_called_safe": 606,
+   "real_test": {
+    "scam_called_safe": 3,
+    "safe_called_scam": 5,
+    "scam_called_scam": 127,
+    "safe_called_safe": 91
+   },
+   "mark4_real": true
+  }
+ },
+ "result": {
+  "A": {
+   "replaces_live": true
+  },
+  "B": {
+   "gain": -0.3,
+   "gain_95": [
+    -1.66,
+    0.95
+   ],
+   "mark1_unseen": false,
+   "ship_seed": 0,
+   "mark2_old_test": false,
+   "mark3_two_seeds": false,
+   "mark4_real": true
+  },
+  "C": {
+   "gain": 1.04,
+   "gain_95": [
+    0.09,
+    1.91
+   ],
+   "mark1_unseen": false,
+   "ship_seed": 0,
+   "mark2_old_test": false,
+   "mark3_two_seeds": false,
+   "mark4_real": true
+  }
+ }
+}

@@ -1,0 +1,35 @@
+# One next step per case. Only facts found in official sources (checked 22 Dec 2026):
+#  1930 and cybercrime.gov.in for online money fraud:
+#    PIB PRID 2042130, PIB PRID 2068606
+#  No government agency investigates by phone or video call:
+#    PIB PRID 2068606 (Mann Ki Baat, 27 Oct 2024)
+#  Never share OTP/PIN; no PIN is needed to receive money; do not click unknown links:
+#    RBI BE(A)WARE booklet
+#  KYC messages: contact your bank directly:
+#    RBI press release prid 57244
+#  Chakshu on sancharsaathi.gov.in for suspicious calls and messages:
+#    PIB PRID 2119782
+# "Lost money? Call 1930" is shown under every Scam and Suspicious card.
+scam:
+  kyc: {en: "Do not click or reply. Check with your bank using the number on your card or its official app.", hi: "क्लिक या जवाब न करें। कार्ड पर लिखे नंबर या आधिकारिक ऐप से बैंक से पूछें।"}
+  otp: {en: "Do not share any code. Call your bank on the number printed on your card.", hi: "कोई भी कोड न बताएँ। कार्ड पर लिखे नंबर से अपने बैंक को कॉल करें।"}
+  job: {en: "Do not pay any fee. Check the job on the company's own website.", hi: "कोई फीस न दें। नौकरी को कंपनी की अपनी वेबसाइट पर जाँचें।"}
+  lottery: {en: "Do not pay or reply. You cannot win a draw you never entered.", hi: "पैसे न दें, जवाब न दें। जिस ड्रॉ में भाग नहीं लिया, उसमें इनाम नहीं मिलता।"}
+  delivery: {en: "Do not click or pay. Check the parcel in the app where you ordered it.", hi: "क्लिक या भुगतान न करें। जिस ऐप से ऑर्डर किया था, उसी में पार्सल देखें।"}
+  digital_arrest: {en: "Cut the call now and tell your family. Then report it on 1930 or cybercrime.gov.in.", hi: "अभी कॉल काटें और परिवार को बताएँ। फिर 1930 या cybercrime.gov.in पर शिकायत करें।"}
+  loan: {en: "Do not pay any fee first. Ask a bank branch directly for a loan.", hi: "पहले कोई फीस न दें। लोन के लिए सीधे बैंक शाखा से पूछें।"}
+  bill: {en: "Do not call that number or pay there. Check the bill in the official app or office.", hi: "उस नंबर पर कॉल या भुगतान न करें। बिल आधिकारिक ऐप या दफ़्तर में जाँचें।"}
+  other: {en: "Do not click, pay or reply. Ask a family member or call the person on a number you already know.", hi: "क्लिक, भुगतान या जवाब न करें। परिवार से पूछें या पहले से पता नंबर पर कॉल करें।"}
+suspicious: {en: "Wait. Do not click, pay or share anything until you check on an official app or number.", hi: "रुकें। आधिकारिक ऐप या नंबर से जाँचने तक क्लिक, भुगतान या कुछ भी साझा न करें।"}
+safe: {en: "Nothing to do now. Still, never share an OTP or PIN with anyone.", hi: "अभी कुछ करने की ज़रूरत नहीं। फिर भी OTP या PIN किसी को न बताएँ।"}
+help: {en: "Already lost money? Call 1930 quickly.", hi: "पैसे कट गए? तुरंत 1930 पर कॉल करें।"}
+types:
+  kyc: {en: "KYC", hi: "KYC"}
+  otp: {en: "OTP / card", hi: "OTP / कार्ड"}
+  job: {en: "Job", hi: "नौकरी"}
+  lottery: {en: "Lottery / prize", hi: "लॉटरी / इनाम"}
+  delivery: {en: "Delivery", hi: "डिलीवरी"}
+  digital_arrest: {en: "Digital arrest", hi: "डिजिटल अरेस्ट"}
+  loan: {en: "Loan", hi: "लोन"}
+  bill: {en: "Bill", hi: "बिल"}
+  other: {en: "Other", hi: "अन्य"}

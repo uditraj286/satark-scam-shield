@@ -1,0 +1,9 @@
+{
+  "name": "v1",
+  "note": "8,419 messages, TF-IDF, live until 22 Dec 2026",
+  "sha256": {
+    "scam_classifier.joblib": "dc020e6e0b87950f5737ba39becc802b39a597dba7f6ecd473c4beddf2f2a7c8",
+    "scam_type.joblib": "b8e698a44974b21a2f245cd90f14f5f3df47cd9a5adbc6a4cb1a53693045ab61",
+    "combiner.json": "5b51e902894607d2c0c4cae75b2153a13e3373199e3342246e0f34098bba6984"
+  }
+}

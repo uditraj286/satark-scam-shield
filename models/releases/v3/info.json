@@ -1,0 +1,9 @@
+{
+  "name": "v3",
+  "note": "TF-IDF trained again with 1,354 more messages: real reported Indian SMS and service SMS",
+  "sha256": {
+    "scam_classifier.joblib": "231c6dc01a2ef7a7896ca86f8fc2efbb1bcfba93581115ebd6d8e3a553f7d294",
+    "scam_type.joblib": "26cf9ae394fa52b127fafc4067d8ceb5dbb82db7454c6f64a2f28a11a6e11fda",
+    "combiner.json": "15185c7a2d540210ad90abca17621d908d55999d2f5781db28c29035447a3c9d"
+  }
+}

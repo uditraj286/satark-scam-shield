@@ -1,0 +1,68 @@
+{
+ "v1": {
+  "real/scam": {
+   "scam": 114,
+   "suspicious": 28,
+   "safe": 13
+  },
+  "real/safe": {
+   "scam": 17,
+   "suspicious": 35,
+   "safe": 75
+  },
+  "old/scam": {
+   "scam": 134,
+   "suspicious": 8,
+   "safe": 5
+  },
+  "old/safe": {
+   "scam": 3,
+   "suspicious": 9,
+   "safe": 612
+  }
+ },
+ "v2": {
+  "real/scam": {
+   "scam": 120,
+   "suspicious": 23,
+   "safe": 12
+  },
+  "real/safe": {
+   "scam": 23,
+   "suspicious": 26,
+   "safe": 78
+  },
+  "old/scam": {
+   "scam": 133,
+   "suspicious": 9,
+   "safe": 5
+  },
+  "old/safe": {
+   "scam": 3,
+   "suspicious": 6,
+   "safe": 615
+  }
+ },
+ "v3": {
+  "real/scam": {
+   "scam": 128,
+   "suspicious": 23,
+   "safe": 4
+  },
+  "real/safe": {
+   "scam": 5,
+   "suspicious": 25,
+   "safe": 97
+  },
+  "old/scam": {
+   "scam": 127,
+   "suspicious": 15,
+   "safe": 5
+  },
+  "old/safe": {
+   "scam": 3,
+   "suspicious": 18,
+   "safe": 603
+  }
+ }
+}

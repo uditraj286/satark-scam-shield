@@ -1,0 +1,119 @@
+{
+ "by_k": {
+  "8": {
+   "val_mean": 0.73,
+   "std": 0.016,
+   "rows": 116
+  },
+  "12": {
+   "val_mean": 0.76,
+   "std": 0.017,
+   "rows": 116
+  },
+  "16": {
+   "val_mean": 0.741,
+   "std": 0.019,
+   "rows": 116
+  },
+  "20": {
+   "val_mean": 0.734,
+   "std": 0.014,
+   "rows": 116
+  },
+  "24": {
+   "val_mean": 0.736,
+   "std": 0.025,
+   "rows": 116
+  },
+  "30": {
+   "val_mean": 0.728,
+   "std": 0.039,
+   "rows": 116
+  }
+ },
+ "k_in_use": 16,
+ "in_use": {
+  "holdout / ridham": [
+   45,
+   49
+  ],
+  "holdout / satark_digital_arrest": [
+   2,
+   4
+  ],
+  "holdout / scamshield_synthetic": [
+   3,
+   5
+  ],
+  "india_test / satark_india_pairs": [
+   11,
+   20
+  ],
+  "real_test / imc_real_india": [
+   100,
+   155
+  ],
+  "train / imc_real_india": [
+   160,
+   220
+  ],
+  "val / imc_real_india": [
+   35,
+   42
+  ],
+  "val / ridham": [
+   43,
+   48
+  ],
+  "val / satark_digital_arrest": [
+   2,
+   2
+  ],
+  "val / satark_india_pairs": [
+   10,
+   20
+  ],
+  "val / scamshield_synthetic": [
+   2,
+   4
+  ]
+ },
+ "in_use_by_type": {
+  "bill": [
+   21,
+   25
+  ],
+  "delivery": [
+   21,
+   26
+  ],
+  "digital_arrest": [
+   8,
+   11
+  ],
+  "job": [
+   30,
+   43
+  ],
+  "kyc": [
+   78,
+   106
+  ],
+  "loan": [
+   12,
+   20
+  ],
+  "lottery": [
+   47,
+   66
+  ],
+  "other": [
+   25,
+   32
+  ],
+  "otp": [
+   11,
+   20
+  ]
+ }
+}

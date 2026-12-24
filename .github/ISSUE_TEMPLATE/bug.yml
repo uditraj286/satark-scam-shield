@@ -1,0 +1,11 @@
+name: Bug
+description: The app does not start, or something on the page is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What happened?", description: Include the steps and any error text. Remove private details.}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: Computer and system, placeholder: "MacBook Air M2, macOS version"}

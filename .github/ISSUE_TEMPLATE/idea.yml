@@ -1,0 +1,8 @@
+name: Idea
+description: Suggest a new red flag or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "What should change, and why?"}
+    validations: {required: true}

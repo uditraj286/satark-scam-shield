@@ -1,0 +1,22 @@
+name: Wrong verdict
+description: A scam was called Safe, or a genuine message was called Scam
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. **Replace names, phone numbers, links, account numbers and OTPs with invented ones** before you paste a message."
+  - type: textarea
+    id: message
+    attributes: {label: Message, description: With all private details replaced}
+    validations: {required: true}
+  - type: dropdown
+    id: got
+    attributes: {label: What the app said, options: [Scam, Suspicious, Safe]}
+    validations: {required: true}
+  - type: dropdown
+    id: expected
+    attributes: {label: What it should say, options: [Scam, Suspicious, Safe]}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: "How do you know?"}
